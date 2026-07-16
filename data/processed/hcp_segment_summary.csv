@@ -1,0 +1,8 @@
+hcp_tier,recommended_channel,hcp_count,monthly_t2d_patients,current_class_rx,mean_priority_score
+Tier A,Hybrid field + medical,172,22127,8047,52.489534883720935
+Tier B,Digital-first + field,288,19405,6721,42.922916666666666
+Tier B,Institutional access,9,904,327,43.06666666666667
+Tier B,Scaled digital,100,8884,2967,41.87
+Tier C,Digital-first + field,204,10049,3312,35.227450980392156
+Tier C,Institutional access,63,3931,1266,31.425396825396824
+Tier C,Scaled digital,301,17567,5920,32.27607973421927

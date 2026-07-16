@@ -1,0 +1,4 @@
+scenario,peak_adoption_pct,month_12_access_pct,persistence_pct,ramp_speed
+Conservative,1.2,45,62,0.34
+Base,2.0,60,72,0.38
+Upside,3.2,72,80,0.43

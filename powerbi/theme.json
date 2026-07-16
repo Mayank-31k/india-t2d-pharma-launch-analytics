@@ -1,0 +1,28 @@
+{
+  "name": "Monid-inspired launch intelligence",
+  "dataColors": ["#315DFF", "#FFD94A", "#27A17C", "#9BB2FF", "#0B0B10", "#E65A5A", "#B8BAC4"],
+  "background": "#F7F7F2",
+  "foreground": "#0B0B10",
+  "tableAccent": "#315DFF",
+  "textClasses": {
+    "title": {"fontFace": "Arial", "fontSize": 14, "color": "#0B0B10"},
+    "header": {"fontFace": "Arial", "fontSize": 11, "color": "#0B0B10"},
+    "label": {"fontFace": "Arial", "fontSize": 10, "color": "#696B75"},
+    "callout": {"fontFace": "Arial", "fontSize": 26, "color": "#0B0B10"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E2E1D9"}}, "radius": 8}],
+        "title": [{"show": true, "fontFamily": "Arial", "fontSize": 12, "fontColor": {"solid": {"color": "#0B0B10"}}}],
+        "visualHeader": [{"show": false}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F7F7F2"}}, "transparency": 0}]
+      }
+    }
+  }
+}

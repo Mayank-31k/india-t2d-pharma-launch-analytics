@@ -1,0 +1,63 @@
+// Executive KPIs
+Wave 1 States =
+CALCULATE(
+    DISTINCTCOUNT('State Market'[state]),
+    'State Market'[launch_wave] = "Wave 1"
+)
+
+Wave 1 Addressable Patients =
+CALCULATE(
+    SUM('State Market'[addressable_patients]),
+    'State Market'[launch_wave] = "Wave 1"
+)
+
+Tier A HCPs =
+CALCULATE(COUNTROWS('HCP Universe'), 'HCP Universe'[hcp_tier] = "Tier A")
+
+Tier A + B HCPs =
+CALCULATE(
+    COUNTROWS('HCP Universe'),
+    'HCP Universe'[hcp_tier] IN {"Tier A", "Tier B"}
+)
+
+Base Year 1 Rx =
+CALCULATE(
+    SUM('Forecast'[monthly_prescriptions]),
+    'Forecast'[scenario] = "Base",
+    'Forecast'[launch_month] <= 12
+)
+
+Selected Scenario Rx =
+SUM('Forecast'[monthly_prescriptions])
+
+Cumulative Rx =
+VAR CurrentMonth = MAX('Forecast'[launch_month])
+RETURN
+    CALCULATE(
+        [Selected Scenario Rx],
+        FILTER(
+            ALLSELECTED('Forecast'[launch_month]),
+            'Forecast'[launch_month] <= CurrentMonth
+        )
+    )
+
+Total Budget INR =
+SUM('Budget'[budget_inr])
+
+Total Budget Crore =
+DIVIDE([Total Budget INR], 10000000)
+
+Expected Incremental Rx =
+SUM('Budget'[expected_incremental_rx])
+
+Cost per Incremental Rx =
+DIVIDE([Total Budget INR], [Expected Incremental Rx])
+
+Average Opportunity Score =
+AVERAGE('State Market'[opportunity_score])
+
+Best Backtest WMAPE =
+MIN('Model Evaluation'[wmape])
+
+Selected Month Gate =
+MAX('Pilot Scorecard'[month_6_gate])

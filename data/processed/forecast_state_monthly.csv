@@ -1,0 +1,865 @@
+scenario,launch_month,state_code,state,launch_wave,adoption_rate,access_rate,persistence_rate,monthly_prescriptions,cumulative_budget_inr
+Conservative,1,MH,Maharashtra,Wave 1,0.001381,0.0375,0.62,66,2196067.17
+Conservative,2,MH,Maharashtra,Wave 1,0.001854,0.075,0.62,176,4392134.35
+Conservative,3,MH,Maharashtra,Wave 1,0.002451,0.1125,0.62,349,6588201.52
+Conservative,4,MH,Maharashtra,Wave 1,0.00318,0.15,0.62,605,8784268.7
+Conservative,5,MH,Maharashtra,Wave 1,0.004035,0.1875,0.62,959,10980335.87
+Conservative,6,MH,Maharashtra,Wave 1,0.00499,0.225,0.62,1423,13176403.04
+Conservative,7,MH,Maharashtra,Wave 1,0.006,0.2625,0.62,1996,15372470.22
+Conservative,8,MH,Maharashtra,Wave 1,0.00701,0.3,0.62,2665,17568537.39
+Conservative,9,MH,Maharashtra,Wave 1,0.007965,0.3375,0.62,3407,19764604.57
+Conservative,10,MH,Maharashtra,Wave 1,0.00882,0.375,0.62,4192,21960671.74
+Conservative,11,MH,Maharashtra,Wave 1,0.009549,0.4125,0.62,4992,24156738.92
+Conservative,12,MH,Maharashtra,Wave 1,0.010146,0.45,0.62,5787,26352806.09
+Conservative,13,MH,Maharashtra,Wave 1,0.010619,0.45,0.62,6056,26352806.09
+Conservative,14,MH,Maharashtra,Wave 1,0.010983,0.45,0.62,6264,26352806.09
+Conservative,15,MH,Maharashtra,Wave 1,0.011258,0.45,0.62,6421,26352806.09
+Conservative,16,MH,Maharashtra,Wave 1,0.011463,0.45,0.62,6537,26352806.09
+Conservative,17,MH,Maharashtra,Wave 1,0.011612,0.45,0.62,6623,26352806.09
+Conservative,18,MH,Maharashtra,Wave 1,0.011722,0.45,0.62,6685,26352806.09
+Conservative,1,TN,Tamil Nadu,Wave 1,0.001381,0.0375,0.62,54,2169154.59
+Conservative,2,TN,Tamil Nadu,Wave 1,0.001854,0.075,0.62,145,4338309.17
+Conservative,3,TN,Tamil Nadu,Wave 1,0.002451,0.1125,0.62,287,6507463.76
+Conservative,4,TN,Tamil Nadu,Wave 1,0.00318,0.15,0.62,496,8676618.34
+Conservative,5,TN,Tamil Nadu,Wave 1,0.004035,0.1875,0.62,787,10845772.93
+Conservative,6,TN,Tamil Nadu,Wave 1,0.00499,0.225,0.62,1168,13014927.52
+Conservative,7,TN,Tamil Nadu,Wave 1,0.006,0.2625,0.62,1638,15184082.1
+Conservative,8,TN,Tamil Nadu,Wave 1,0.00701,0.3,0.62,2188,17353236.69
+Conservative,9,TN,Tamil Nadu,Wave 1,0.007965,0.3375,0.62,2796,19522391.27
+Conservative,10,TN,Tamil Nadu,Wave 1,0.00882,0.375,0.62,3441,21691545.86
+Conservative,11,TN,Tamil Nadu,Wave 1,0.009549,0.4125,0.62,4098,23860700.44
+Conservative,12,TN,Tamil Nadu,Wave 1,0.010146,0.45,0.62,4750,26029855.03
+Conservative,13,TN,Tamil Nadu,Wave 1,0.010619,0.45,0.62,4971,26029855.03
+Conservative,14,TN,Tamil Nadu,Wave 1,0.010983,0.45,0.62,5142,26029855.03
+Conservative,15,TN,Tamil Nadu,Wave 1,0.011258,0.45,0.62,5270,26029855.03
+Conservative,16,TN,Tamil Nadu,Wave 1,0.011463,0.45,0.62,5366,26029855.03
+Conservative,17,TN,Tamil Nadu,Wave 1,0.011612,0.45,0.62,5436,26029855.03
+Conservative,18,TN,Tamil Nadu,Wave 1,0.011722,0.45,0.62,5487,26029855.03
+Conservative,1,KL,Kerala,Wave 1,0.001381,0.0375,0.62,35,1956545.14
+Conservative,2,KL,Kerala,Wave 1,0.001854,0.075,0.62,93,3913090.28
+Conservative,3,KL,Kerala,Wave 1,0.002451,0.1125,0.62,184,5869635.42
+Conservative,4,KL,Kerala,Wave 1,0.00318,0.15,0.62,319,7826180.57
+Conservative,5,KL,Kerala,Wave 1,0.004035,0.1875,0.62,506,9782725.71
+Conservative,6,KL,Kerala,Wave 1,0.00499,0.225,0.62,751,11739270.85
+Conservative,7,KL,Kerala,Wave 1,0.006,0.2625,0.62,1054,13695815.99
+Conservative,8,KL,Kerala,Wave 1,0.00701,0.3,0.62,1407,15652361.13
+Conservative,9,KL,Kerala,Wave 1,0.007965,0.3375,0.62,1798,17608906.27
+Conservative,10,KL,Kerala,Wave 1,0.00882,0.375,0.62,2212,19565451.42
+Conservative,11,KL,Kerala,Wave 1,0.009549,0.4125,0.62,2635,21521996.56
+Conservative,12,KL,Kerala,Wave 1,0.010146,0.45,0.62,3054,23478541.7
+Conservative,13,KL,Kerala,Wave 1,0.010619,0.45,0.62,3196,23478541.7
+Conservative,14,KL,Kerala,Wave 1,0.010983,0.45,0.62,3306,23478541.7
+Conservative,15,KL,Kerala,Wave 1,0.011258,0.45,0.62,3389,23478541.7
+Conservative,16,KL,Kerala,Wave 1,0.011463,0.45,0.62,3450,23478541.7
+Conservative,17,KL,Kerala,Wave 1,0.011612,0.45,0.62,3495,23478541.7
+Conservative,18,KL,Kerala,Wave 1,0.011722,0.45,0.62,3528,23478541.7
+Conservative,1,KA,Karnataka,Wave 1,0.001381,0.0375,0.62,35,1897337.45
+Conservative,2,KA,Karnataka,Wave 1,0.001854,0.075,0.62,93,3794674.9
+Conservative,3,KA,Karnataka,Wave 1,0.002451,0.1125,0.62,185,5692012.35
+Conservative,4,KA,Karnataka,Wave 1,0.00318,0.15,0.62,320,7589349.8
+Conservative,5,KA,Karnataka,Wave 1,0.004035,0.1875,0.62,508,9486687.25
+Conservative,6,KA,Karnataka,Wave 1,0.00499,0.225,0.62,754,11384024.7
+Conservative,7,KA,Karnataka,Wave 1,0.006,0.2625,0.62,1058,13281362.14
+Conservative,8,KA,Karnataka,Wave 1,0.00701,0.3,0.62,1412,15178699.59
+Conservative,9,KA,Karnataka,Wave 1,0.007965,0.3375,0.62,1805,17076037.04
+Conservative,10,KA,Karnataka,Wave 1,0.00882,0.375,0.62,2221,18973374.49
+Conservative,11,KA,Karnataka,Wave 1,0.009549,0.4125,0.62,2645,20870711.94
+Conservative,12,KA,Karnataka,Wave 1,0.010146,0.45,0.62,3066,22768049.39
+Conservative,13,KA,Karnataka,Wave 1,0.010619,0.45,0.62,3209,22768049.39
+Conservative,14,KA,Karnataka,Wave 1,0.010983,0.45,0.62,3319,22768049.39
+Conservative,15,KA,Karnataka,Wave 1,0.011258,0.45,0.62,3402,22768049.39
+Conservative,16,KA,Karnataka,Wave 1,0.011463,0.45,0.62,3464,22768049.39
+Conservative,17,KA,Karnataka,Wave 1,0.011612,0.45,0.62,3509,22768049.39
+Conservative,18,KA,Karnataka,Wave 1,0.011722,0.45,0.62,3542,22768049.39
+Conservative,1,DL,Delhi,Wave 1,0.001381,0.0375,0.62,21,1867733.6
+Conservative,2,DL,Delhi,Wave 1,0.001854,0.075,0.62,56,3735467.2
+Conservative,3,DL,Delhi,Wave 1,0.002451,0.1125,0.62,111,5603200.8
+Conservative,4,DL,Delhi,Wave 1,0.00318,0.15,0.62,193,7470934.41
+Conservative,5,DL,Delhi,Wave 1,0.004035,0.1875,0.62,306,9338668.01
+Conservative,6,DL,Delhi,Wave 1,0.00499,0.225,0.62,454,11206401.61
+Conservative,7,DL,Delhi,Wave 1,0.006,0.2625,0.62,637,13074135.21
+Conservative,8,DL,Delhi,Wave 1,0.00701,0.3,0.62,850,14941868.81
+Conservative,9,DL,Delhi,Wave 1,0.007965,0.3375,0.62,1087,16809602.41
+Conservative,10,DL,Delhi,Wave 1,0.00882,0.375,0.62,1337,18677336.02
+Conservative,11,DL,Delhi,Wave 1,0.009549,0.4125,0.62,1592,20545069.62
+Conservative,12,DL,Delhi,Wave 1,0.010146,0.45,0.62,1846,22412803.22
+Conservative,13,DL,Delhi,Wave 1,0.010619,0.45,0.62,1932,22412803.22
+Conservative,14,DL,Delhi,Wave 1,0.010983,0.45,0.62,1998,22412803.22
+Conservative,15,DL,Delhi,Wave 1,0.011258,0.45,0.62,2048,22412803.22
+Conservative,16,DL,Delhi,Wave 1,0.011463,0.45,0.62,2085,22412803.22
+Conservative,17,DL,Delhi,Wave 1,0.011612,0.45,0.62,2112,22412803.22
+Conservative,18,DL,Delhi,Wave 1,0.011722,0.45,0.62,2132,22412803.22
+Conservative,1,TG,Telangana,Wave 1,0.001381,0.0375,0.62,23,1641667.86
+Conservative,2,TG,Telangana,Wave 1,0.001854,0.075,0.62,61,3283335.72
+Conservative,3,TG,Telangana,Wave 1,0.002451,0.1125,0.62,122,4925003.58
+Conservative,4,TG,Telangana,Wave 1,0.00318,0.15,0.62,211,6566671.45
+Conservative,5,TG,Telangana,Wave 1,0.004035,0.1875,0.62,335,8208339.31
+Conservative,6,TG,Telangana,Wave 1,0.00499,0.225,0.62,497,9850007.17
+Conservative,7,TG,Telangana,Wave 1,0.006,0.2625,0.62,697,11491675.03
+Conservative,8,TG,Telangana,Wave 1,0.00701,0.3,0.62,930,13133342.89
+Conservative,9,TG,Telangana,Wave 1,0.007965,0.3375,0.62,1189,14775010.76
+Conservative,10,TG,Telangana,Wave 1,0.00882,0.375,0.62,1463,16416678.62
+Conservative,11,TG,Telangana,Wave 1,0.009549,0.4125,0.62,1742,18058346.48
+Conservative,12,TG,Telangana,Wave 1,0.010146,0.45,0.62,2020,19700014.34
+Conservative,13,TG,Telangana,Wave 1,0.010619,0.45,0.62,2114,19700014.34
+Conservative,14,TG,Telangana,Wave 1,0.010983,0.45,0.62,2186,19700014.34
+Conservative,15,TG,Telangana,Wave 1,0.011258,0.45,0.62,2241,19700014.34
+Conservative,16,TG,Telangana,Wave 1,0.011463,0.45,0.62,2281,19700014.34
+Conservative,17,TG,Telangana,Wave 1,0.011612,0.45,0.62,2311,19700014.34
+Conservative,18,TG,Telangana,Wave 1,0.011722,0.45,0.62,2333,19700014.34
+Conservative,1,GJ,Gujarat,Wave 1,0.001381,0.0375,0.62,24,1593225.21
+Conservative,2,GJ,Gujarat,Wave 1,0.001854,0.075,0.62,65,3186450.41
+Conservative,3,GJ,Gujarat,Wave 1,0.002451,0.1125,0.62,129,4779675.62
+Conservative,4,GJ,Gujarat,Wave 1,0.00318,0.15,0.62,223,6372900.82
+Conservative,5,GJ,Gujarat,Wave 1,0.004035,0.1875,0.62,353,7966126.03
+Conservative,6,GJ,Gujarat,Wave 1,0.00499,0.225,0.62,524,9559351.23
+Conservative,7,GJ,Gujarat,Wave 1,0.006,0.2625,0.62,735,11152576.44
+Conservative,8,GJ,Gujarat,Wave 1,0.00701,0.3,0.62,982,12745801.64
+Conservative,9,GJ,Gujarat,Wave 1,0.007965,0.3375,0.62,1255,14339026.85
+Conservative,10,GJ,Gujarat,Wave 1,0.00882,0.375,0.62,1544,15932252.05
+Conservative,11,GJ,Gujarat,Wave 1,0.009549,0.4125,0.62,1839,17525477.25
+Conservative,12,GJ,Gujarat,Wave 1,0.010146,0.45,0.62,2131,19118702.46
+Conservative,13,GJ,Gujarat,Wave 1,0.010619,0.45,0.62,2231,19118702.46
+Conservative,14,GJ,Gujarat,Wave 1,0.010983,0.45,0.62,2307,19118702.46
+Conservative,15,GJ,Gujarat,Wave 1,0.011258,0.45,0.62,2365,19118702.46
+Conservative,16,GJ,Gujarat,Wave 1,0.011463,0.45,0.62,2408,19118702.46
+Conservative,17,GJ,Gujarat,Wave 1,0.011612,0.45,0.62,2439,19118702.46
+Conservative,18,GJ,Gujarat,Wave 1,0.011722,0.45,0.62,2462,19118702.46
+Conservative,1,WB,West Bengal,Wave 1,0.001381,0.0375,0.62,33,1582460.17
+Conservative,2,WB,West Bengal,Wave 1,0.001854,0.075,0.62,90,3164920.34
+Conservative,3,WB,West Bengal,Wave 1,0.002451,0.1125,0.62,178,4747380.51
+Conservative,4,WB,West Bengal,Wave 1,0.00318,0.15,0.62,308,6329840.68
+Conservative,5,WB,West Bengal,Wave 1,0.004035,0.1875,0.62,488,7912300.85
+Conservative,6,WB,West Bengal,Wave 1,0.00499,0.225,0.62,724,9494761.02
+Conservative,7,WB,West Bengal,Wave 1,0.006,0.2625,0.62,1016,11077221.18
+Conservative,8,WB,West Bengal,Wave 1,0.00701,0.3,0.62,1357,12659681.35
+Conservative,9,WB,West Bengal,Wave 1,0.007965,0.3375,0.62,1734,14242141.52
+Conservative,10,WB,West Bengal,Wave 1,0.00882,0.375,0.62,2134,15824601.69
+Conservative,11,WB,West Bengal,Wave 1,0.009549,0.4125,0.62,2541,17407061.86
+Conservative,12,WB,West Bengal,Wave 1,0.010146,0.45,0.62,2946,18989522.03
+Conservative,13,WB,West Bengal,Wave 1,0.010619,0.45,0.62,3083,18989522.03
+Conservative,14,WB,West Bengal,Wave 1,0.010983,0.45,0.62,3189,18989522.03
+Conservative,15,WB,West Bengal,Wave 1,0.011258,0.45,0.62,3269,18989522.03
+Conservative,16,WB,West Bengal,Wave 1,0.011463,0.45,0.62,3328,18989522.03
+Conservative,17,WB,West Bengal,Wave 1,0.011612,0.45,0.62,3372,18989522.03
+Conservative,18,WB,West Bengal,Wave 1,0.011722,0.45,0.62,3403,18989522.03
+Conservative,1,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,338500.55
+Conservative,2,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,677001.1
+Conservative,3,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,1015501.65
+Conservative,4,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,1354002.2
+Conservative,5,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,1692502.75
+Conservative,6,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,2031003.3
+Conservative,7,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,2369503.85
+Conservative,8,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,2708004.4
+Conservative,9,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.62,0,3046504.95
+Conservative,10,AP,Andhra Pradesh,Wave 2,0.001381,0.0375,0.62,28,3385005.5
+Conservative,11,AP,Andhra Pradesh,Wave 2,0.001854,0.075,0.62,74,3723506.05
+Conservative,12,AP,Andhra Pradesh,Wave 2,0.002451,0.1125,0.62,147,4062006.6
+Conservative,13,AP,Andhra Pradesh,Wave 2,0.00318,0.15,0.62,254,4062006.6
+Conservative,14,AP,Andhra Pradesh,Wave 2,0.004035,0.1875,0.62,402,4062006.6
+Conservative,15,AP,Andhra Pradesh,Wave 2,0.00499,0.225,0.62,597,4062006.6
+Conservative,16,AP,Andhra Pradesh,Wave 2,0.006,0.2625,0.62,837,4062006.6
+Conservative,17,AP,Andhra Pradesh,Wave 2,0.00701,0.3,0.62,1118,4062006.6
+Conservative,18,AP,Andhra Pradesh,Wave 2,0.007965,0.3375,0.62,1429,4062006.6
+Conservative,1,PB,Punjab,Wave 2,0.0,0.0,0.62,0,293646.24
+Conservative,2,PB,Punjab,Wave 2,0.0,0.0,0.62,0,587292.47
+Conservative,3,PB,Punjab,Wave 2,0.0,0.0,0.62,0,880938.71
+Conservative,4,PB,Punjab,Wave 2,0.0,0.0,0.62,0,1174584.95
+Conservative,5,PB,Punjab,Wave 2,0.0,0.0,0.62,0,1468231.19
+Conservative,6,PB,Punjab,Wave 2,0.0,0.0,0.62,0,1761877.43
+Conservative,7,PB,Punjab,Wave 2,0.0,0.0,0.62,0,2055523.66
+Conservative,8,PB,Punjab,Wave 2,0.0,0.0,0.62,0,2349169.9
+Conservative,9,PB,Punjab,Wave 2,0.0,0.0,0.62,0,2642816.14
+Conservative,10,PB,Punjab,Wave 2,0.001381,0.0375,0.62,17,2936462.38
+Conservative,11,PB,Punjab,Wave 2,0.001854,0.075,0.62,44,3230108.61
+Conservative,12,PB,Punjab,Wave 2,0.002451,0.1125,0.62,88,3523754.85
+Conservative,13,PB,Punjab,Wave 2,0.00318,0.15,0.62,153,3523754.85
+Conservative,14,PB,Punjab,Wave 2,0.004035,0.1875,0.62,242,3523754.85
+Conservative,15,PB,Punjab,Wave 2,0.00499,0.225,0.62,359,3523754.85
+Conservative,16,PB,Punjab,Wave 2,0.006,0.2625,0.62,504,3523754.85
+Conservative,17,PB,Punjab,Wave 2,0.00701,0.3,0.62,673,3523754.85
+Conservative,18,PB,Punjab,Wave 2,0.007965,0.3375,0.62,860,3523754.85
+Conservative,1,HR,Haryana,Wave 2,0.0,0.0,0.62,0,261949.19
+Conservative,2,HR,Haryana,Wave 2,0.0,0.0,0.62,0,523898.38
+Conservative,3,HR,Haryana,Wave 2,0.0,0.0,0.62,0,785847.57
+Conservative,4,HR,Haryana,Wave 2,0.0,0.0,0.62,0,1047796.75
+Conservative,5,HR,Haryana,Wave 2,0.0,0.0,0.62,0,1309745.94
+Conservative,6,HR,Haryana,Wave 2,0.0,0.0,0.62,0,1571695.13
+Conservative,7,HR,Haryana,Wave 2,0.0,0.0,0.62,0,1833644.32
+Conservative,8,HR,Haryana,Wave 2,0.0,0.0,0.62,0,2095593.51
+Conservative,9,HR,Haryana,Wave 2,0.0,0.0,0.62,0,2357542.7
+Conservative,10,HR,Haryana,Wave 2,0.001381,0.0375,0.62,13,2619491.88
+Conservative,11,HR,Haryana,Wave 2,0.001854,0.075,0.62,36,2881441.07
+Conservative,12,HR,Haryana,Wave 2,0.002451,0.1125,0.62,71,3143390.26
+Conservative,13,HR,Haryana,Wave 2,0.00318,0.15,0.62,123,3143390.26
+Conservative,14,HR,Haryana,Wave 2,0.004035,0.1875,0.62,196,3143390.26
+Conservative,15,HR,Haryana,Wave 2,0.00499,0.225,0.62,290,3143390.26
+Conservative,16,HR,Haryana,Wave 2,0.006,0.2625,0.62,407,3143390.26
+Conservative,17,HR,Haryana,Wave 2,0.00701,0.3,0.62,544,3143390.26
+Conservative,18,HR,Haryana,Wave 2,0.007965,0.3375,0.62,695,3143390.26
+Conservative,1,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,232046.31
+Conservative,2,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,464092.63
+Conservative,3,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,696138.94
+Conservative,4,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,928185.25
+Conservative,5,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,1160231.57
+Conservative,6,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,1392277.88
+Conservative,7,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,1624324.19
+Conservative,8,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,1856370.51
+Conservative,9,RJ,Rajasthan,Wave 2,0.0,0.0,0.62,0,2088416.82
+Conservative,10,RJ,Rajasthan,Wave 2,0.001381,0.0375,0.62,17,2320463.13
+Conservative,11,RJ,Rajasthan,Wave 2,0.001854,0.075,0.62,45,2552509.45
+Conservative,12,RJ,Rajasthan,Wave 2,0.002451,0.1125,0.62,90,2784555.76
+Conservative,13,RJ,Rajasthan,Wave 2,0.00318,0.15,0.62,155,2784555.76
+Conservative,14,RJ,Rajasthan,Wave 2,0.004035,0.1875,0.62,246,2784555.76
+Conservative,15,RJ,Rajasthan,Wave 2,0.00499,0.225,0.62,365,2784555.76
+Conservative,16,RJ,Rajasthan,Wave 2,0.006,0.2625,0.62,511,2784555.76
+Conservative,17,RJ,Rajasthan,Wave 2,0.00701,0.3,0.62,683,2784555.76
+Conservative,18,RJ,Rajasthan,Wave 2,0.007965,0.3375,0.62,873,2784555.76
+Conservative,1,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,199751.21
+Conservative,2,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,399502.41
+Conservative,3,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,599253.62
+Conservative,4,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,799004.83
+Conservative,5,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,998756.04
+Conservative,6,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,1198507.24
+Conservative,7,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,1398258.45
+Conservative,8,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,1598009.66
+Conservative,9,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.62,0,1797760.87
+Conservative,10,UP,Uttar Pradesh,Wave 2,0.001381,0.0375,0.62,21,1997512.07
+Conservative,11,UP,Uttar Pradesh,Wave 2,0.001854,0.075,0.62,56,2197263.28
+Conservative,12,UP,Uttar Pradesh,Wave 2,0.002451,0.1125,0.62,111,2397014.49
+Conservative,13,UP,Uttar Pradesh,Wave 2,0.00318,0.15,0.62,193,2397014.49
+Conservative,14,UP,Uttar Pradesh,Wave 2,0.004035,0.1875,0.62,306,2397014.49
+Conservative,15,UP,Uttar Pradesh,Wave 2,0.00499,0.225,0.62,454,2397014.49
+Conservative,16,UP,Uttar Pradesh,Wave 2,0.006,0.2625,0.62,637,2397014.49
+Conservative,17,UP,Uttar Pradesh,Wave 2,0.00701,0.3,0.62,850,2397014.49
+Conservative,18,UP,Uttar Pradesh,Wave 2,0.007965,0.3375,0.62,1087,2397014.49
+Conservative,1,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,193770.63
+Conservative,2,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,387541.27
+Conservative,3,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,581311.9
+Conservative,4,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,775082.53
+Conservative,5,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,968853.17
+Conservative,6,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,1162623.8
+Conservative,7,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,1356394.43
+Conservative,8,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,1550165.07
+Conservative,9,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.62,0,1743935.7
+Conservative,10,MP,Madhya Pradesh,Wave 2,0.001381,0.0375,0.62,15,1937706.33
+Conservative,11,MP,Madhya Pradesh,Wave 2,0.001854,0.075,0.62,40,2131476.97
+Conservative,12,MP,Madhya Pradesh,Wave 2,0.002451,0.1125,0.62,79,2325247.6
+Conservative,13,MP,Madhya Pradesh,Wave 2,0.00318,0.15,0.62,137,2325247.6
+Conservative,14,MP,Madhya Pradesh,Wave 2,0.004035,0.1875,0.62,217,2325247.6
+Conservative,15,MP,Madhya Pradesh,Wave 2,0.00499,0.225,0.62,322,2325247.6
+Conservative,16,MP,Madhya Pradesh,Wave 2,0.006,0.2625,0.62,451,2325247.6
+Conservative,17,MP,Madhya Pradesh,Wave 2,0.00701,0.3,0.62,602,2325247.6
+Conservative,18,MP,Madhya Pradesh,Wave 2,0.007965,0.3375,0.62,770,2325247.6
+Conservative,1,OD,Odisha,Wave 2,0.0,0.0,0.62,0,133964.88
+Conservative,2,OD,Odisha,Wave 2,0.0,0.0,0.62,0,267929.77
+Conservative,3,OD,Odisha,Wave 2,0.0,0.0,0.62,0,401894.65
+Conservative,4,OD,Odisha,Wave 2,0.0,0.0,0.62,0,535859.53
+Conservative,5,OD,Odisha,Wave 2,0.0,0.0,0.62,0,669824.41
+Conservative,6,OD,Odisha,Wave 2,0.0,0.0,0.62,0,803789.3
+Conservative,7,OD,Odisha,Wave 2,0.0,0.0,0.62,0,937754.18
+Conservative,8,OD,Odisha,Wave 2,0.0,0.0,0.62,0,1071719.06
+Conservative,9,OD,Odisha,Wave 2,0.0,0.0,0.62,0,1205683.94
+Conservative,10,OD,Odisha,Wave 2,0.001381,0.0375,0.62,8,1339648.82
+Conservative,11,OD,Odisha,Wave 2,0.001854,0.075,0.62,23,1473613.71
+Conservative,12,OD,Odisha,Wave 2,0.002451,0.1125,0.62,45,1607578.59
+Conservative,13,OD,Odisha,Wave 2,0.00318,0.15,0.62,77,1607578.59
+Conservative,14,OD,Odisha,Wave 2,0.004035,0.1875,0.62,123,1607578.59
+Conservative,15,OD,Odisha,Wave 2,0.00499,0.225,0.62,182,1607578.59
+Conservative,16,OD,Odisha,Wave 2,0.006,0.2625,0.62,255,1607578.59
+Conservative,17,OD,Odisha,Wave 2,0.00701,0.3,0.62,341,1607578.59
+Conservative,18,OD,Odisha,Wave 2,0.007965,0.3375,0.62,436,1607578.59
+Conservative,1,BR,Bihar,Wave 2,0.0,0.0,0.62,0,108846.47
+Conservative,2,BR,Bihar,Wave 2,0.0,0.0,0.62,0,217692.93
+Conservative,3,BR,Bihar,Wave 2,0.0,0.0,0.62,0,326539.4
+Conservative,4,BR,Bihar,Wave 2,0.0,0.0,0.62,0,435385.86
+Conservative,5,BR,Bihar,Wave 2,0.0,0.0,0.62,0,544232.33
+Conservative,6,BR,Bihar,Wave 2,0.0,0.0,0.62,0,653078.8
+Conservative,7,BR,Bihar,Wave 2,0.0,0.0,0.62,0,761925.26
+Conservative,8,BR,Bihar,Wave 2,0.0,0.0,0.62,0,870771.73
+Conservative,9,BR,Bihar,Wave 2,0.0,0.0,0.62,0,979618.19
+Conservative,10,BR,Bihar,Wave 2,0.001381,0.0375,0.62,13,1088464.66
+Conservative,11,BR,Bihar,Wave 2,0.001854,0.075,0.62,34,1197311.12
+Conservative,12,BR,Bihar,Wave 2,0.002451,0.1125,0.62,68,1306157.59
+Conservative,13,BR,Bihar,Wave 2,0.00318,0.15,0.62,118,1306157.59
+Conservative,14,BR,Bihar,Wave 2,0.004035,0.1875,0.62,188,1306157.59
+Conservative,15,BR,Bihar,Wave 2,0.00499,0.225,0.62,278,1306157.59
+Conservative,16,BR,Bihar,Wave 2,0.006,0.2625,0.62,390,1306157.59
+Conservative,17,BR,Bihar,Wave 2,0.00701,0.3,0.62,521,1306157.59
+Conservative,18,BR,Bihar,Wave 2,0.007965,0.3375,0.62,666,1306157.59
+Base,1,MH,Maharashtra,Wave 1,0.001856,0.05,0.72,137,2196067.17
+Base,2,MH,Maharashtra,Wave 1,0.002602,0.1,0.72,383,4392134.35
+Base,3,MH,Maharashtra,Wave 1,0.003589,0.15,0.72,792,6588201.52
+Base,4,MH,Maharashtra,Wave 1,0.004846,0.2,0.72,1427,8784268.7
+Base,5,MH,Maharashtra,Wave 1,0.006373,0.25,0.72,2345,10980335.87
+Base,6,MH,Maharashtra,Wave 1,0.008123,0.3,0.72,3586,13176403.04
+Base,7,MH,Maharashtra,Wave 1,0.01,0.35,0.72,5151,15372470.22
+Base,8,MH,Maharashtra,Wave 1,0.011877,0.4,0.72,6993,17568537.39
+Base,9,MH,Maharashtra,Wave 1,0.013627,0.45,0.72,9026,19764604.57
+Base,10,MH,Maharashtra,Wave 1,0.015154,0.5,0.72,11152,21960671.74
+Base,11,MH,Maharashtra,Wave 1,0.016411,0.55,0.72,13285,24156738.92
+Base,12,MH,Maharashtra,Wave 1,0.017398,0.6,0.72,15364,26352806.09
+Base,13,MH,Maharashtra,Wave 1,0.018144,0.6,0.72,16023,26352806.09
+Base,14,MH,Maharashtra,Wave 1,0.018692,0.6,0.72,16507,26352806.09
+Base,15,MH,Maharashtra,Wave 1,0.019087,0.6,0.72,16856,26352806.09
+Base,16,MH,Maharashtra,Wave 1,0.019366,0.6,0.72,17102,26352806.09
+Base,17,MH,Maharashtra,Wave 1,0.019562,0.6,0.72,17275,26352806.09
+Base,18,MH,Maharashtra,Wave 1,0.019699,0.6,0.72,17396,26352806.09
+Base,1,TN,Tamil Nadu,Wave 1,0.001856,0.05,0.72,112,2169154.59
+Base,2,TN,Tamil Nadu,Wave 1,0.002602,0.1,0.72,314,4338309.17
+Base,3,TN,Tamil Nadu,Wave 1,0.003589,0.15,0.72,650,6507463.76
+Base,4,TN,Tamil Nadu,Wave 1,0.004846,0.2,0.72,1171,8676618.34
+Base,5,TN,Tamil Nadu,Wave 1,0.006373,0.25,0.72,1925,10845772.93
+Base,6,TN,Tamil Nadu,Wave 1,0.008123,0.3,0.72,2944,13014927.52
+Base,7,TN,Tamil Nadu,Wave 1,0.01,0.35,0.72,4228,15184082.1
+Base,8,TN,Tamil Nadu,Wave 1,0.011877,0.4,0.72,5740,17353236.69
+Base,9,TN,Tamil Nadu,Wave 1,0.013627,0.45,0.72,7408,19522391.27
+Base,10,TN,Tamil Nadu,Wave 1,0.015154,0.5,0.72,9153,21691545.86
+Base,11,TN,Tamil Nadu,Wave 1,0.016411,0.55,0.72,10904,23860700.44
+Base,12,TN,Tamil Nadu,Wave 1,0.017398,0.6,0.72,12611,26029855.03
+Base,13,TN,Tamil Nadu,Wave 1,0.018144,0.6,0.72,13152,26029855.03
+Base,14,TN,Tamil Nadu,Wave 1,0.018692,0.6,0.72,13549,26029855.03
+Base,15,TN,Tamil Nadu,Wave 1,0.019087,0.6,0.72,13835,26029855.03
+Base,16,TN,Tamil Nadu,Wave 1,0.019366,0.6,0.72,14038,26029855.03
+Base,17,TN,Tamil Nadu,Wave 1,0.019562,0.6,0.72,14180,26029855.03
+Base,18,TN,Tamil Nadu,Wave 1,0.019699,0.6,0.72,14278,26029855.03
+Base,1,KL,Kerala,Wave 1,0.001856,0.05,0.72,72,1956545.14
+Base,2,KL,Kerala,Wave 1,0.002602,0.1,0.72,202,3913090.28
+Base,3,KL,Kerala,Wave 1,0.003589,0.15,0.72,418,5869635.42
+Base,4,KL,Kerala,Wave 1,0.004846,0.2,0.72,753,7826180.57
+Base,5,KL,Kerala,Wave 1,0.006373,0.25,0.72,1238,9782725.71
+Base,6,KL,Kerala,Wave 1,0.008123,0.3,0.72,1893,11739270.85
+Base,7,KL,Kerala,Wave 1,0.01,0.35,0.72,2719,13695815.99
+Base,8,KL,Kerala,Wave 1,0.011877,0.4,0.72,3691,15652361.13
+Base,9,KL,Kerala,Wave 1,0.013627,0.45,0.72,4763,17608906.27
+Base,10,KL,Kerala,Wave 1,0.015154,0.5,0.72,5886,19565451.42
+Base,11,KL,Kerala,Wave 1,0.016411,0.55,0.72,7011,21521996.56
+Base,12,KL,Kerala,Wave 1,0.017398,0.6,0.72,8109,23478541.7
+Base,13,KL,Kerala,Wave 1,0.018144,0.6,0.72,8457,23478541.7
+Base,14,KL,Kerala,Wave 1,0.018692,0.6,0.72,8712,23478541.7
+Base,15,KL,Kerala,Wave 1,0.019087,0.6,0.72,8896,23478541.7
+Base,16,KL,Kerala,Wave 1,0.019366,0.6,0.72,9026,23478541.7
+Base,17,KL,Kerala,Wave 1,0.019562,0.6,0.72,9118,23478541.7
+Base,18,KL,Kerala,Wave 1,0.019699,0.6,0.72,9181,23478541.7
+Base,1,KA,Karnataka,Wave 1,0.001856,0.05,0.72,72,1897337.45
+Base,2,KA,Karnataka,Wave 1,0.002602,0.1,0.72,203,3794674.9
+Base,3,KA,Karnataka,Wave 1,0.003589,0.15,0.72,420,5692012.35
+Base,4,KA,Karnataka,Wave 1,0.004846,0.2,0.72,756,7589349.8
+Base,5,KA,Karnataka,Wave 1,0.006373,0.25,0.72,1243,9486687.25
+Base,6,KA,Karnataka,Wave 1,0.008123,0.3,0.72,1900,11384024.7
+Base,7,KA,Karnataka,Wave 1,0.01,0.35,0.72,2730,13281362.14
+Base,8,KA,Karnataka,Wave 1,0.011877,0.4,0.72,3705,15178699.59
+Base,9,KA,Karnataka,Wave 1,0.013627,0.45,0.72,4782,17076037.04
+Base,10,KA,Karnataka,Wave 1,0.015154,0.5,0.72,5909,18973374.49
+Base,11,KA,Karnataka,Wave 1,0.016411,0.55,0.72,7039,20870711.94
+Base,12,KA,Karnataka,Wave 1,0.017398,0.6,0.72,8141,22768049.39
+Base,13,KA,Karnataka,Wave 1,0.018144,0.6,0.72,8490,22768049.39
+Base,14,KA,Karnataka,Wave 1,0.018692,0.6,0.72,8747,22768049.39
+Base,15,KA,Karnataka,Wave 1,0.019087,0.6,0.72,8931,22768049.39
+Base,16,KA,Karnataka,Wave 1,0.019366,0.6,0.72,9062,22768049.39
+Base,17,KA,Karnataka,Wave 1,0.019562,0.6,0.72,9154,22768049.39
+Base,18,KA,Karnataka,Wave 1,0.019699,0.6,0.72,9218,22768049.39
+Base,1,DL,Delhi,Wave 1,0.001856,0.05,0.72,44,1867733.6
+Base,2,DL,Delhi,Wave 1,0.002602,0.1,0.72,122,3735467.2
+Base,3,DL,Delhi,Wave 1,0.003589,0.15,0.72,253,5603200.8
+Base,4,DL,Delhi,Wave 1,0.004846,0.2,0.72,455,7470934.41
+Base,5,DL,Delhi,Wave 1,0.006373,0.25,0.72,748,9338668.01
+Base,6,DL,Delhi,Wave 1,0.008123,0.3,0.72,1144,11206401.61
+Base,7,DL,Delhi,Wave 1,0.01,0.35,0.72,1643,13074135.21
+Base,8,DL,Delhi,Wave 1,0.011877,0.4,0.72,2230,14941868.81
+Base,9,DL,Delhi,Wave 1,0.013627,0.45,0.72,2878,16809602.41
+Base,10,DL,Delhi,Wave 1,0.015154,0.5,0.72,3557,18677336.02
+Base,11,DL,Delhi,Wave 1,0.016411,0.55,0.72,4237,20545069.62
+Base,12,DL,Delhi,Wave 1,0.017398,0.6,0.72,4900,22412803.22
+Base,13,DL,Delhi,Wave 1,0.018144,0.6,0.72,5110,22412803.22
+Base,14,DL,Delhi,Wave 1,0.018692,0.6,0.72,5265,22412803.22
+Base,15,DL,Delhi,Wave 1,0.019087,0.6,0.72,5376,22412803.22
+Base,16,DL,Delhi,Wave 1,0.019366,0.6,0.72,5454,22412803.22
+Base,17,DL,Delhi,Wave 1,0.019562,0.6,0.72,5510,22412803.22
+Base,18,DL,Delhi,Wave 1,0.019699,0.6,0.72,5548,22412803.22
+Base,1,TG,Telangana,Wave 1,0.001856,0.05,0.72,48,1641667.86
+Base,2,TG,Telangana,Wave 1,0.002602,0.1,0.72,134,3283335.72
+Base,3,TG,Telangana,Wave 1,0.003589,0.15,0.72,277,4925003.58
+Base,4,TG,Telangana,Wave 1,0.004846,0.2,0.72,498,6566671.45
+Base,5,TG,Telangana,Wave 1,0.006373,0.25,0.72,818,8208339.31
+Base,6,TG,Telangana,Wave 1,0.008123,0.3,0.72,1252,9850007.17
+Base,7,TG,Telangana,Wave 1,0.01,0.35,0.72,1798,11491675.03
+Base,8,TG,Telangana,Wave 1,0.011877,0.4,0.72,2440,13133342.89
+Base,9,TG,Telangana,Wave 1,0.013627,0.45,0.72,3150,14775010.76
+Base,10,TG,Telangana,Wave 1,0.015154,0.5,0.72,3892,16416678.62
+Base,11,TG,Telangana,Wave 1,0.016411,0.55,0.72,4636,18058346.48
+Base,12,TG,Telangana,Wave 1,0.017398,0.6,0.72,5362,19700014.34
+Base,13,TG,Telangana,Wave 1,0.018144,0.6,0.72,5592,19700014.34
+Base,14,TG,Telangana,Wave 1,0.018692,0.6,0.72,5761,19700014.34
+Base,15,TG,Telangana,Wave 1,0.019087,0.6,0.72,5882,19700014.34
+Base,16,TG,Telangana,Wave 1,0.019366,0.6,0.72,5968,19700014.34
+Base,17,TG,Telangana,Wave 1,0.019562,0.6,0.72,6029,19700014.34
+Base,18,TG,Telangana,Wave 1,0.019699,0.6,0.72,6071,19700014.34
+Base,1,GJ,Gujarat,Wave 1,0.001856,0.05,0.72,50,1593225.21
+Base,2,GJ,Gujarat,Wave 1,0.002602,0.1,0.72,141,3186450.41
+Base,3,GJ,Gujarat,Wave 1,0.003589,0.15,0.72,292,4779675.62
+Base,4,GJ,Gujarat,Wave 1,0.004846,0.2,0.72,525,6372900.82
+Base,5,GJ,Gujarat,Wave 1,0.006373,0.25,0.72,864,7966126.03
+Base,6,GJ,Gujarat,Wave 1,0.008123,0.3,0.72,1321,9559351.23
+Base,7,GJ,Gujarat,Wave 1,0.01,0.35,0.72,1897,11152576.44
+Base,8,GJ,Gujarat,Wave 1,0.011877,0.4,0.72,2575,12745801.64
+Base,9,GJ,Gujarat,Wave 1,0.013627,0.45,0.72,3324,14339026.85
+Base,10,GJ,Gujarat,Wave 1,0.015154,0.5,0.72,4107,15932252.05
+Base,11,GJ,Gujarat,Wave 1,0.016411,0.55,0.72,4893,17525477.25
+Base,12,GJ,Gujarat,Wave 1,0.017398,0.6,0.72,5659,19118702.46
+Base,13,GJ,Gujarat,Wave 1,0.018144,0.6,0.72,5901,19118702.46
+Base,14,GJ,Gujarat,Wave 1,0.018692,0.6,0.72,6080,19118702.46
+Base,15,GJ,Gujarat,Wave 1,0.019087,0.6,0.72,6208,19118702.46
+Base,16,GJ,Gujarat,Wave 1,0.019366,0.6,0.72,6299,19118702.46
+Base,17,GJ,Gujarat,Wave 1,0.019562,0.6,0.72,6363,19118702.46
+Base,18,GJ,Gujarat,Wave 1,0.019699,0.6,0.72,6407,19118702.46
+Base,1,WB,West Bengal,Wave 1,0.001856,0.05,0.72,70,1582460.17
+Base,2,WB,West Bengal,Wave 1,0.002602,0.1,0.72,195,3164920.34
+Base,3,WB,West Bengal,Wave 1,0.003589,0.15,0.72,403,4747380.51
+Base,4,WB,West Bengal,Wave 1,0.004846,0.2,0.72,726,6329840.68
+Base,5,WB,West Bengal,Wave 1,0.006373,0.25,0.72,1194,7912300.85
+Base,6,WB,West Bengal,Wave 1,0.008123,0.3,0.72,1826,9494761.02
+Base,7,WB,West Bengal,Wave 1,0.01,0.35,0.72,2622,11077221.18
+Base,8,WB,West Bengal,Wave 1,0.011877,0.4,0.72,3560,12659681.35
+Base,9,WB,West Bengal,Wave 1,0.013627,0.45,0.72,4595,14242141.52
+Base,10,WB,West Bengal,Wave 1,0.015154,0.5,0.72,5677,15824601.69
+Base,11,WB,West Bengal,Wave 1,0.016411,0.55,0.72,6763,17407061.86
+Base,12,WB,West Bengal,Wave 1,0.017398,0.6,0.72,7821,18989522.03
+Base,13,WB,West Bengal,Wave 1,0.018144,0.6,0.72,8157,18989522.03
+Base,14,WB,West Bengal,Wave 1,0.018692,0.6,0.72,8403,18989522.03
+Base,15,WB,West Bengal,Wave 1,0.019087,0.6,0.72,8581,18989522.03
+Base,16,WB,West Bengal,Wave 1,0.019366,0.6,0.72,8706,18989522.03
+Base,17,WB,West Bengal,Wave 1,0.019562,0.6,0.72,8795,18989522.03
+Base,18,WB,West Bengal,Wave 1,0.019699,0.6,0.72,8856,18989522.03
+Base,1,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,338500.55
+Base,2,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,677001.1
+Base,3,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,1015501.65
+Base,4,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,1354002.2
+Base,5,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,1692502.75
+Base,6,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,2031003.3
+Base,7,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,2369503.85
+Base,8,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,2708004.4
+Base,9,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.72,0,3046504.95
+Base,10,AP,Andhra Pradesh,Wave 2,0.001856,0.05,0.72,57,3385005.5
+Base,11,AP,Andhra Pradesh,Wave 2,0.002602,0.1,0.72,161,3723506.05
+Base,12,AP,Andhra Pradesh,Wave 2,0.003589,0.15,0.72,332,4062006.6
+Base,13,AP,Andhra Pradesh,Wave 2,0.004846,0.2,0.72,598,4062006.6
+Base,14,AP,Andhra Pradesh,Wave 2,0.006373,0.25,0.72,983,4062006.6
+Base,15,AP,Andhra Pradesh,Wave 2,0.008123,0.3,0.72,1504,4062006.6
+Base,16,AP,Andhra Pradesh,Wave 2,0.01,0.35,0.72,2160,4062006.6
+Base,17,AP,Andhra Pradesh,Wave 2,0.011877,0.4,0.72,2933,4062006.6
+Base,18,AP,Andhra Pradesh,Wave 2,0.013627,0.45,0.72,3785,4062006.6
+Base,1,PB,Punjab,Wave 2,0.0,0.0,0.72,0,293646.24
+Base,2,PB,Punjab,Wave 2,0.0,0.0,0.72,0,587292.47
+Base,3,PB,Punjab,Wave 2,0.0,0.0,0.72,0,880938.71
+Base,4,PB,Punjab,Wave 2,0.0,0.0,0.72,0,1174584.95
+Base,5,PB,Punjab,Wave 2,0.0,0.0,0.72,0,1468231.19
+Base,6,PB,Punjab,Wave 2,0.0,0.0,0.72,0,1761877.43
+Base,7,PB,Punjab,Wave 2,0.0,0.0,0.72,0,2055523.66
+Base,8,PB,Punjab,Wave 2,0.0,0.0,0.72,0,2349169.9
+Base,9,PB,Punjab,Wave 2,0.0,0.0,0.72,0,2642816.14
+Base,10,PB,Punjab,Wave 2,0.001856,0.05,0.72,34,2936462.38
+Base,11,PB,Punjab,Wave 2,0.002602,0.1,0.72,97,3230108.61
+Base,12,PB,Punjab,Wave 2,0.003589,0.15,0.72,200,3523754.85
+Base,13,PB,Punjab,Wave 2,0.004846,0.2,0.72,360,3523754.85
+Base,14,PB,Punjab,Wave 2,0.006373,0.25,0.72,592,3523754.85
+Base,15,PB,Punjab,Wave 2,0.008123,0.3,0.72,905,3523754.85
+Base,16,PB,Punjab,Wave 2,0.01,0.35,0.72,1300,3523754.85
+Base,17,PB,Punjab,Wave 2,0.011877,0.4,0.72,1765,3523754.85
+Base,18,PB,Punjab,Wave 2,0.013627,0.45,0.72,2278,3523754.85
+Base,1,HR,Haryana,Wave 2,0.0,0.0,0.72,0,261949.19
+Base,2,HR,Haryana,Wave 2,0.0,0.0,0.72,0,523898.38
+Base,3,HR,Haryana,Wave 2,0.0,0.0,0.72,0,785847.57
+Base,4,HR,Haryana,Wave 2,0.0,0.0,0.72,0,1047796.75
+Base,5,HR,Haryana,Wave 2,0.0,0.0,0.72,0,1309745.94
+Base,6,HR,Haryana,Wave 2,0.0,0.0,0.72,0,1571695.13
+Base,7,HR,Haryana,Wave 2,0.0,0.0,0.72,0,1833644.32
+Base,8,HR,Haryana,Wave 2,0.0,0.0,0.72,0,2095593.51
+Base,9,HR,Haryana,Wave 2,0.0,0.0,0.72,0,2357542.7
+Base,10,HR,Haryana,Wave 2,0.001856,0.05,0.72,28,2619491.88
+Base,11,HR,Haryana,Wave 2,0.002602,0.1,0.72,78,2881441.07
+Base,12,HR,Haryana,Wave 2,0.003589,0.15,0.72,162,3143390.26
+Base,13,HR,Haryana,Wave 2,0.004846,0.2,0.72,291,3143390.26
+Base,14,HR,Haryana,Wave 2,0.006373,0.25,0.72,478,3143390.26
+Base,15,HR,Haryana,Wave 2,0.008123,0.3,0.72,732,3143390.26
+Base,16,HR,Haryana,Wave 2,0.01,0.35,0.72,1051,3143390.26
+Base,17,HR,Haryana,Wave 2,0.011877,0.4,0.72,1427,3143390.26
+Base,18,HR,Haryana,Wave 2,0.013627,0.45,0.72,1841,3143390.26
+Base,1,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,232046.31
+Base,2,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,464092.63
+Base,3,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,696138.94
+Base,4,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,928185.25
+Base,5,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,1160231.57
+Base,6,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,1392277.88
+Base,7,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,1624324.19
+Base,8,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,1856370.51
+Base,9,RJ,Rajasthan,Wave 2,0.0,0.0,0.72,0,2088416.82
+Base,10,RJ,Rajasthan,Wave 2,0.001856,0.05,0.72,35,2320463.13
+Base,11,RJ,Rajasthan,Wave 2,0.002602,0.1,0.72,98,2552509.45
+Base,12,RJ,Rajasthan,Wave 2,0.003589,0.15,0.72,203,2784555.76
+Base,13,RJ,Rajasthan,Wave 2,0.004846,0.2,0.72,366,2784555.76
+Base,14,RJ,Rajasthan,Wave 2,0.006373,0.25,0.72,601,2784555.76
+Base,15,RJ,Rajasthan,Wave 2,0.008123,0.3,0.72,919,2784555.76
+Base,16,RJ,Rajasthan,Wave 2,0.01,0.35,0.72,1320,2784555.76
+Base,17,RJ,Rajasthan,Wave 2,0.011877,0.4,0.72,1792,2784555.76
+Base,18,RJ,Rajasthan,Wave 2,0.013627,0.45,0.72,2313,2784555.76
+Base,1,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,199751.21
+Base,2,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,399502.41
+Base,3,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,599253.62
+Base,4,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,799004.83
+Base,5,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,998756.04
+Base,6,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,1198507.24
+Base,7,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,1398258.45
+Base,8,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,1598009.66
+Base,9,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.72,0,1797760.87
+Base,10,UP,Uttar Pradesh,Wave 2,0.001856,0.05,0.72,44,1997512.07
+Base,11,UP,Uttar Pradesh,Wave 2,0.002602,0.1,0.72,122,2197263.28
+Base,12,UP,Uttar Pradesh,Wave 2,0.003589,0.15,0.72,253,2397014.49
+Base,13,UP,Uttar Pradesh,Wave 2,0.004846,0.2,0.72,455,2397014.49
+Base,14,UP,Uttar Pradesh,Wave 2,0.006373,0.25,0.72,748,2397014.49
+Base,15,UP,Uttar Pradesh,Wave 2,0.008123,0.3,0.72,1144,2397014.49
+Base,16,UP,Uttar Pradesh,Wave 2,0.01,0.35,0.72,1643,2397014.49
+Base,17,UP,Uttar Pradesh,Wave 2,0.011877,0.4,0.72,2230,2397014.49
+Base,18,UP,Uttar Pradesh,Wave 2,0.013627,0.45,0.72,2879,2397014.49
+Base,1,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,193770.63
+Base,2,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,387541.27
+Base,3,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,581311.9
+Base,4,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,775082.53
+Base,5,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,968853.17
+Base,6,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,1162623.8
+Base,7,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,1356394.43
+Base,8,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,1550165.07
+Base,9,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.72,0,1743935.7
+Base,10,MP,Madhya Pradesh,Wave 2,0.001856,0.05,0.72,31,1937706.33
+Base,11,MP,Madhya Pradesh,Wave 2,0.002602,0.1,0.72,87,2131476.97
+Base,12,MP,Madhya Pradesh,Wave 2,0.003589,0.15,0.72,179,2325247.6
+Base,13,MP,Madhya Pradesh,Wave 2,0.004846,0.2,0.72,322,2325247.6
+Base,14,MP,Madhya Pradesh,Wave 2,0.006373,0.25,0.72,530,2325247.6
+Base,15,MP,Madhya Pradesh,Wave 2,0.008123,0.3,0.72,810,2325247.6
+Base,16,MP,Madhya Pradesh,Wave 2,0.01,0.35,0.72,1164,2325247.6
+Base,17,MP,Madhya Pradesh,Wave 2,0.011877,0.4,0.72,1580,2325247.6
+Base,18,MP,Madhya Pradesh,Wave 2,0.013627,0.45,0.72,2039,2325247.6
+Base,1,OD,Odisha,Wave 2,0.0,0.0,0.72,0,133964.88
+Base,2,OD,Odisha,Wave 2,0.0,0.0,0.72,0,267929.77
+Base,3,OD,Odisha,Wave 2,0.0,0.0,0.72,0,401894.65
+Base,4,OD,Odisha,Wave 2,0.0,0.0,0.72,0,535859.53
+Base,5,OD,Odisha,Wave 2,0.0,0.0,0.72,0,669824.41
+Base,6,OD,Odisha,Wave 2,0.0,0.0,0.72,0,803789.3
+Base,7,OD,Odisha,Wave 2,0.0,0.0,0.72,0,937754.18
+Base,8,OD,Odisha,Wave 2,0.0,0.0,0.72,0,1071719.06
+Base,9,OD,Odisha,Wave 2,0.0,0.0,0.72,0,1205683.94
+Base,10,OD,Odisha,Wave 2,0.001856,0.05,0.72,17,1339648.82
+Base,11,OD,Odisha,Wave 2,0.002602,0.1,0.72,49,1473613.71
+Base,12,OD,Odisha,Wave 2,0.003589,0.15,0.72,101,1607578.59
+Base,13,OD,Odisha,Wave 2,0.004846,0.2,0.72,182,1607578.59
+Base,14,OD,Odisha,Wave 2,0.006373,0.25,0.72,300,1607578.59
+Base,15,OD,Odisha,Wave 2,0.008123,0.3,0.72,459,1607578.59
+Base,16,OD,Odisha,Wave 2,0.01,0.35,0.72,659,1607578.59
+Base,17,OD,Odisha,Wave 2,0.011877,0.4,0.72,894,1607578.59
+Base,18,OD,Odisha,Wave 2,0.013627,0.45,0.72,1154,1607578.59
+Base,1,BR,Bihar,Wave 2,0.0,0.0,0.72,0,108846.47
+Base,2,BR,Bihar,Wave 2,0.0,0.0,0.72,0,217692.93
+Base,3,BR,Bihar,Wave 2,0.0,0.0,0.72,0,326539.4
+Base,4,BR,Bihar,Wave 2,0.0,0.0,0.72,0,435385.86
+Base,5,BR,Bihar,Wave 2,0.0,0.0,0.72,0,544232.33
+Base,6,BR,Bihar,Wave 2,0.0,0.0,0.72,0,653078.8
+Base,7,BR,Bihar,Wave 2,0.0,0.0,0.72,0,761925.26
+Base,8,BR,Bihar,Wave 2,0.0,0.0,0.72,0,870771.73
+Base,9,BR,Bihar,Wave 2,0.0,0.0,0.72,0,979618.19
+Base,10,BR,Bihar,Wave 2,0.001856,0.05,0.72,27,1088464.66
+Base,11,BR,Bihar,Wave 2,0.002602,0.1,0.72,75,1197311.12
+Base,12,BR,Bihar,Wave 2,0.003589,0.15,0.72,155,1306157.59
+Base,13,BR,Bihar,Wave 2,0.004846,0.2,0.72,279,1306157.59
+Base,14,BR,Bihar,Wave 2,0.006373,0.25,0.72,459,1306157.59
+Base,15,BR,Bihar,Wave 2,0.008123,0.3,0.72,701,1306157.59
+Base,16,BR,Bihar,Wave 2,0.01,0.35,0.72,1008,1306157.59
+Base,17,BR,Bihar,Wave 2,0.011877,0.4,0.72,1368,1306157.59
+Base,18,BR,Bihar,Wave 2,0.013627,0.45,0.72,1765,1306157.59
+Upside,1,MH,Maharashtra,Wave 1,0.002254,0.06,0.8,221,2196067.17
+Upside,2,MH,Maharashtra,Wave 1,0.003339,0.12,0.8,655,4392134.35
+Upside,3,MH,Maharashtra,Wave 1,0.00486,0.18,0.8,1431,6588201.52
+Upside,4,MH,Maharashtra,Wave 1,0.006907,0.24,0.8,2711,8784268.7
+Upside,5,MH,Maharashtra,Wave 1,0.009515,0.3,0.8,4668,10980335.87
+Upside,6,MH,Maharashtra,Wave 1,0.012612,0.36,0.8,7425,13176403.04
+Upside,7,MH,Maharashtra,Wave 1,0.016,0.42,0.8,10990,15372470.22
+Upside,8,MH,Maharashtra,Wave 1,0.019388,0.48,0.8,15219,17568537.39
+Upside,9,MH,Maharashtra,Wave 1,0.022485,0.54,0.8,19857,19764604.57
+Upside,10,MH,Maharashtra,Wave 1,0.025093,0.6,0.8,24621,21960671.74
+Upside,11,MH,Maharashtra,Wave 1,0.02714,0.66,0.8,29293,24156738.92
+Upside,12,MH,Maharashtra,Wave 1,0.028661,0.72,0.8,33748,26352806.09
+Upside,13,MH,Maharashtra,Wave 1,0.029746,0.72,0.8,35025,26352806.09
+Upside,14,MH,Maharashtra,Wave 1,0.030497,0.72,0.8,35909,26352806.09
+Upside,15,MH,Maharashtra,Wave 1,0.031006,0.72,0.8,36508,26352806.09
+Upside,16,MH,Maharashtra,Wave 1,0.031346,0.72,0.8,36909,26352806.09
+Upside,17,MH,Maharashtra,Wave 1,0.031572,0.72,0.8,37174,26352806.09
+Upside,18,MH,Maharashtra,Wave 1,0.03172,0.72,0.8,37349,26352806.09
+Upside,1,TN,Tamil Nadu,Wave 1,0.002254,0.06,0.8,182,2169154.59
+Upside,2,TN,Tamil Nadu,Wave 1,0.003339,0.12,0.8,538,4338309.17
+Upside,3,TN,Tamil Nadu,Wave 1,0.00486,0.18,0.8,1174,6507463.76
+Upside,4,TN,Tamil Nadu,Wave 1,0.006907,0.24,0.8,2225,8676618.34
+Upside,5,TN,Tamil Nadu,Wave 1,0.009515,0.3,0.8,3832,10845772.93
+Upside,6,TN,Tamil Nadu,Wave 1,0.012612,0.36,0.8,6094,13014927.52
+Upside,7,TN,Tamil Nadu,Wave 1,0.016,0.42,0.8,9020,15184082.1
+Upside,8,TN,Tamil Nadu,Wave 1,0.019388,0.48,0.8,12492,17353236.69
+Upside,9,TN,Tamil Nadu,Wave 1,0.022485,0.54,0.8,16298,19522391.27
+Upside,10,TN,Tamil Nadu,Wave 1,0.025093,0.6,0.8,20209,21691545.86
+Upside,11,TN,Tamil Nadu,Wave 1,0.02714,0.66,0.8,24044,23860700.44
+Upside,12,TN,Tamil Nadu,Wave 1,0.028661,0.72,0.8,27700,26029855.03
+Upside,13,TN,Tamil Nadu,Wave 1,0.029746,0.72,0.8,28748,26029855.03
+Upside,14,TN,Tamil Nadu,Wave 1,0.030497,0.72,0.8,29474,26029855.03
+Upside,15,TN,Tamil Nadu,Wave 1,0.031006,0.72,0.8,29966,26029855.03
+Upside,16,TN,Tamil Nadu,Wave 1,0.031346,0.72,0.8,30295,26029855.03
+Upside,17,TN,Tamil Nadu,Wave 1,0.031572,0.72,0.8,30513,26029855.03
+Upside,18,TN,Tamil Nadu,Wave 1,0.03172,0.72,0.8,30656,26029855.03
+Upside,1,KL,Kerala,Wave 1,0.002254,0.06,0.8,117,1956545.14
+Upside,2,KL,Kerala,Wave 1,0.003339,0.12,0.8,346,3913090.28
+Upside,3,KL,Kerala,Wave 1,0.00486,0.18,0.8,755,5869635.42
+Upside,4,KL,Kerala,Wave 1,0.006907,0.24,0.8,1431,7826180.57
+Upside,5,KL,Kerala,Wave 1,0.009515,0.3,0.8,2464,9782725.71
+Upside,6,KL,Kerala,Wave 1,0.012612,0.36,0.8,3919,11739270.85
+Upside,7,KL,Kerala,Wave 1,0.016,0.42,0.8,5800,13695815.99
+Upside,8,KL,Kerala,Wave 1,0.019388,0.48,0.8,8032,15652361.13
+Upside,9,KL,Kerala,Wave 1,0.022485,0.54,0.8,10480,17608906.27
+Upside,10,KL,Kerala,Wave 1,0.025093,0.6,0.8,12995,19565451.42
+Upside,11,KL,Kerala,Wave 1,0.02714,0.66,0.8,15460,21521996.56
+Upside,12,KL,Kerala,Wave 1,0.028661,0.72,0.8,17811,23478541.7
+Upside,13,KL,Kerala,Wave 1,0.029746,0.72,0.8,18485,23478541.7
+Upside,14,KL,Kerala,Wave 1,0.030497,0.72,0.8,18952,23478541.7
+Upside,15,KL,Kerala,Wave 1,0.031006,0.72,0.8,19268,23478541.7
+Upside,16,KL,Kerala,Wave 1,0.031346,0.72,0.8,19480,23478541.7
+Upside,17,KL,Kerala,Wave 1,0.031572,0.72,0.8,19620,23478541.7
+Upside,18,KL,Kerala,Wave 1,0.03172,0.72,0.8,19712,23478541.7
+Upside,1,KA,Karnataka,Wave 1,0.002254,0.06,0.8,117,1897337.45
+Upside,2,KA,Karnataka,Wave 1,0.003339,0.12,0.8,347,3794674.9
+Upside,3,KA,Karnataka,Wave 1,0.00486,0.18,0.8,758,5692012.35
+Upside,4,KA,Karnataka,Wave 1,0.006907,0.24,0.8,1437,7589349.8
+Upside,5,KA,Karnataka,Wave 1,0.009515,0.3,0.8,2474,9486687.25
+Upside,6,KA,Karnataka,Wave 1,0.012612,0.36,0.8,3934,11384024.7
+Upside,7,KA,Karnataka,Wave 1,0.016,0.42,0.8,5823,13281362.14
+Upside,8,KA,Karnataka,Wave 1,0.019388,0.48,0.8,8064,15178699.59
+Upside,9,KA,Karnataka,Wave 1,0.022485,0.54,0.8,10522,17076037.04
+Upside,10,KA,Karnataka,Wave 1,0.025093,0.6,0.8,13046,18973374.49
+Upside,11,KA,Karnataka,Wave 1,0.02714,0.66,0.8,15522,20870711.94
+Upside,12,KA,Karnataka,Wave 1,0.028661,0.72,0.8,17882,22768049.39
+Upside,13,KA,Karnataka,Wave 1,0.029746,0.72,0.8,18559,22768049.39
+Upside,14,KA,Karnataka,Wave 1,0.030497,0.72,0.8,19027,22768049.39
+Upside,15,KA,Karnataka,Wave 1,0.031006,0.72,0.8,19345,22768049.39
+Upside,16,KA,Karnataka,Wave 1,0.031346,0.72,0.8,19557,22768049.39
+Upside,17,KA,Karnataka,Wave 1,0.031572,0.72,0.8,19698,22768049.39
+Upside,18,KA,Karnataka,Wave 1,0.03172,0.72,0.8,19790,22768049.39
+Upside,1,DL,Delhi,Wave 1,0.002254,0.06,0.8,71,1867733.6
+Upside,2,DL,Delhi,Wave 1,0.003339,0.12,0.8,209,3735467.2
+Upside,3,DL,Delhi,Wave 1,0.00486,0.18,0.8,456,5603200.8
+Upside,4,DL,Delhi,Wave 1,0.006907,0.24,0.8,865,7470934.41
+Upside,5,DL,Delhi,Wave 1,0.009515,0.3,0.8,1489,9338668.01
+Upside,6,DL,Delhi,Wave 1,0.012612,0.36,0.8,2368,11206401.61
+Upside,7,DL,Delhi,Wave 1,0.016,0.42,0.8,3505,13074135.21
+Upside,8,DL,Delhi,Wave 1,0.019388,0.48,0.8,4854,14941868.81
+Upside,9,DL,Delhi,Wave 1,0.022485,0.54,0.8,6333,16809602.41
+Upside,10,DL,Delhi,Wave 1,0.025093,0.6,0.8,7852,18677336.02
+Upside,11,DL,Delhi,Wave 1,0.02714,0.66,0.8,9342,20545069.62
+Upside,12,DL,Delhi,Wave 1,0.028661,0.72,0.8,10763,22412803.22
+Upside,13,DL,Delhi,Wave 1,0.029746,0.72,0.8,11170,22412803.22
+Upside,14,DL,Delhi,Wave 1,0.030497,0.72,0.8,11452,22412803.22
+Upside,15,DL,Delhi,Wave 1,0.031006,0.72,0.8,11643,22412803.22
+Upside,16,DL,Delhi,Wave 1,0.031346,0.72,0.8,11771,22412803.22
+Upside,17,DL,Delhi,Wave 1,0.031572,0.72,0.8,11856,22412803.22
+Upside,18,DL,Delhi,Wave 1,0.03172,0.72,0.8,11912,22412803.22
+Upside,1,TG,Telangana,Wave 1,0.002254,0.06,0.8,77,1641667.86
+Upside,2,TG,Telangana,Wave 1,0.003339,0.12,0.8,229,3283335.72
+Upside,3,TG,Telangana,Wave 1,0.00486,0.18,0.8,499,4925003.58
+Upside,4,TG,Telangana,Wave 1,0.006907,0.24,0.8,946,6566671.45
+Upside,5,TG,Telangana,Wave 1,0.009515,0.3,0.8,1629,8208339.31
+Upside,6,TG,Telangana,Wave 1,0.012612,0.36,0.8,2591,9850007.17
+Upside,7,TG,Telangana,Wave 1,0.016,0.42,0.8,3835,11491675.03
+Upside,8,TG,Telangana,Wave 1,0.019388,0.48,0.8,5311,13133342.89
+Upside,9,TG,Telangana,Wave 1,0.022485,0.54,0.8,6930,14775010.76
+Upside,10,TG,Telangana,Wave 1,0.025093,0.6,0.8,8592,16416678.62
+Upside,11,TG,Telangana,Wave 1,0.02714,0.66,0.8,10223,18058346.48
+Upside,12,TG,Telangana,Wave 1,0.028661,0.72,0.8,11777,19700014.34
+Upside,13,TG,Telangana,Wave 1,0.029746,0.72,0.8,12223,19700014.34
+Upside,14,TG,Telangana,Wave 1,0.030497,0.72,0.8,12532,19700014.34
+Upside,15,TG,Telangana,Wave 1,0.031006,0.72,0.8,12741,19700014.34
+Upside,16,TG,Telangana,Wave 1,0.031346,0.72,0.8,12881,19700014.34
+Upside,17,TG,Telangana,Wave 1,0.031572,0.72,0.8,12973,19700014.34
+Upside,18,TG,Telangana,Wave 1,0.03172,0.72,0.8,13034,19700014.34
+Upside,1,GJ,Gujarat,Wave 1,0.002254,0.06,0.8,81,1593225.21
+Upside,2,GJ,Gujarat,Wave 1,0.003339,0.12,0.8,241,3186450.41
+Upside,3,GJ,Gujarat,Wave 1,0.00486,0.18,0.8,527,4779675.62
+Upside,4,GJ,Gujarat,Wave 1,0.006907,0.24,0.8,998,6372900.82
+Upside,5,GJ,Gujarat,Wave 1,0.009515,0.3,0.8,1719,7966126.03
+Upside,6,GJ,Gujarat,Wave 1,0.012612,0.36,0.8,2735,9559351.23
+Upside,7,GJ,Gujarat,Wave 1,0.016,0.42,0.8,4048,11152576.44
+Upside,8,GJ,Gujarat,Wave 1,0.019388,0.48,0.8,5605,12745801.64
+Upside,9,GJ,Gujarat,Wave 1,0.022485,0.54,0.8,7313,14339026.85
+Upside,10,GJ,Gujarat,Wave 1,0.025093,0.6,0.8,9068,15932252.05
+Upside,11,GJ,Gujarat,Wave 1,0.02714,0.66,0.8,10789,17525477.25
+Upside,12,GJ,Gujarat,Wave 1,0.028661,0.72,0.8,12430,19118702.46
+Upside,13,GJ,Gujarat,Wave 1,0.029746,0.72,0.8,12900,19118702.46
+Upside,14,GJ,Gujarat,Wave 1,0.030497,0.72,0.8,13226,19118702.46
+Upside,15,GJ,Gujarat,Wave 1,0.031006,0.72,0.8,13446,19118702.46
+Upside,16,GJ,Gujarat,Wave 1,0.031346,0.72,0.8,13594,19118702.46
+Upside,17,GJ,Gujarat,Wave 1,0.031572,0.72,0.8,13692,19118702.46
+Upside,18,GJ,Gujarat,Wave 1,0.03172,0.72,0.8,13756,19118702.46
+Upside,1,WB,West Bengal,Wave 1,0.002254,0.06,0.8,113,1582460.17
+Upside,2,WB,West Bengal,Wave 1,0.003339,0.12,0.8,334,3164920.34
+Upside,3,WB,West Bengal,Wave 1,0.00486,0.18,0.8,728,4747380.51
+Upside,4,WB,West Bengal,Wave 1,0.006907,0.24,0.8,1380,6329840.68
+Upside,5,WB,West Bengal,Wave 1,0.009515,0.3,0.8,2376,7912300.85
+Upside,6,WB,West Bengal,Wave 1,0.012612,0.36,0.8,3780,9494761.02
+Upside,7,WB,West Bengal,Wave 1,0.016,0.42,0.8,5595,11077221.18
+Upside,8,WB,West Bengal,Wave 1,0.019388,0.48,0.8,7748,12659681.35
+Upside,9,WB,West Bengal,Wave 1,0.022485,0.54,0.8,10109,14242141.52
+Upside,10,WB,West Bengal,Wave 1,0.025093,0.6,0.8,12534,15824601.69
+Upside,11,WB,West Bengal,Wave 1,0.02714,0.66,0.8,14913,17407061.86
+Upside,12,WB,West Bengal,Wave 1,0.028661,0.72,0.8,17180,18989522.03
+Upside,13,WB,West Bengal,Wave 1,0.029746,0.72,0.8,17830,18989522.03
+Upside,14,WB,West Bengal,Wave 1,0.030497,0.72,0.8,18280,18989522.03
+Upside,15,WB,West Bengal,Wave 1,0.031006,0.72,0.8,18586,18989522.03
+Upside,16,WB,West Bengal,Wave 1,0.031346,0.72,0.8,18790,18989522.03
+Upside,17,WB,West Bengal,Wave 1,0.031572,0.72,0.8,18925,18989522.03
+Upside,18,WB,West Bengal,Wave 1,0.03172,0.72,0.8,19014,18989522.03
+Upside,1,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,338500.55
+Upside,2,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,677001.1
+Upside,3,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,1015501.65
+Upside,4,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,1354002.2
+Upside,5,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,1692502.75
+Upside,6,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,2031003.3
+Upside,7,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,2369503.85
+Upside,8,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,2708004.4
+Upside,9,AP,Andhra Pradesh,Wave 2,0.0,0.0,0.8,0,3046504.95
+Upside,10,AP,Andhra Pradesh,Wave 2,0.002254,0.06,0.8,93,3385005.5
+Upside,11,AP,Andhra Pradesh,Wave 2,0.003339,0.12,0.8,275,3723506.05
+Upside,12,AP,Andhra Pradesh,Wave 2,0.00486,0.18,0.8,600,4062006.6
+Upside,13,AP,Andhra Pradesh,Wave 2,0.006907,0.24,0.8,1137,4062006.6
+Upside,14,AP,Andhra Pradesh,Wave 2,0.009515,0.3,0.8,1958,4062006.6
+Upside,15,AP,Andhra Pradesh,Wave 2,0.012612,0.36,0.8,3114,4062006.6
+Upside,16,AP,Andhra Pradesh,Wave 2,0.016,0.42,0.8,4609,4062006.6
+Upside,17,AP,Andhra Pradesh,Wave 2,0.019388,0.48,0.8,6383,4062006.6
+Upside,18,AP,Andhra Pradesh,Wave 2,0.022485,0.54,0.8,8327,4062006.6
+Upside,1,PB,Punjab,Wave 2,0.0,0.0,0.8,0,293646.24
+Upside,2,PB,Punjab,Wave 2,0.0,0.0,0.8,0,587292.47
+Upside,3,PB,Punjab,Wave 2,0.0,0.0,0.8,0,880938.71
+Upside,4,PB,Punjab,Wave 2,0.0,0.0,0.8,0,1174584.95
+Upside,5,PB,Punjab,Wave 2,0.0,0.0,0.8,0,1468231.19
+Upside,6,PB,Punjab,Wave 2,0.0,0.0,0.8,0,1761877.43
+Upside,7,PB,Punjab,Wave 2,0.0,0.0,0.8,0,2055523.66
+Upside,8,PB,Punjab,Wave 2,0.0,0.0,0.8,0,2349169.9
+Upside,9,PB,Punjab,Wave 2,0.0,0.0,0.8,0,2642816.14
+Upside,10,PB,Punjab,Wave 2,0.002254,0.06,0.8,56,2936462.38
+Upside,11,PB,Punjab,Wave 2,0.003339,0.12,0.8,165,3230108.61
+Upside,12,PB,Punjab,Wave 2,0.00486,0.18,0.8,361,3523754.85
+Upside,13,PB,Punjab,Wave 2,0.006907,0.24,0.8,684,3523754.85
+Upside,14,PB,Punjab,Wave 2,0.009515,0.3,0.8,1178,3523754.85
+Upside,15,PB,Punjab,Wave 2,0.012612,0.36,0.8,1874,3523754.85
+Upside,16,PB,Punjab,Wave 2,0.016,0.42,0.8,2773,3523754.85
+Upside,17,PB,Punjab,Wave 2,0.019388,0.48,0.8,3841,3523754.85
+Upside,18,PB,Punjab,Wave 2,0.022485,0.54,0.8,5011,3523754.85
+Upside,1,HR,Haryana,Wave 2,0.0,0.0,0.8,0,261949.19
+Upside,2,HR,Haryana,Wave 2,0.0,0.0,0.8,0,523898.38
+Upside,3,HR,Haryana,Wave 2,0.0,0.0,0.8,0,785847.57
+Upside,4,HR,Haryana,Wave 2,0.0,0.0,0.8,0,1047796.75
+Upside,5,HR,Haryana,Wave 2,0.0,0.0,0.8,0,1309745.94
+Upside,6,HR,Haryana,Wave 2,0.0,0.0,0.8,0,1571695.13
+Upside,7,HR,Haryana,Wave 2,0.0,0.0,0.8,0,1833644.32
+Upside,8,HR,Haryana,Wave 2,0.0,0.0,0.8,0,2095593.51
+Upside,9,HR,Haryana,Wave 2,0.0,0.0,0.8,0,2357542.7
+Upside,10,HR,Haryana,Wave 2,0.002254,0.06,0.8,45,2619491.88
+Upside,11,HR,Haryana,Wave 2,0.003339,0.12,0.8,134,2881441.07
+Upside,12,HR,Haryana,Wave 2,0.00486,0.18,0.8,292,3143390.26
+Upside,13,HR,Haryana,Wave 2,0.006907,0.24,0.8,553,3143390.26
+Upside,14,HR,Haryana,Wave 2,0.009515,0.3,0.8,952,3143390.26
+Upside,15,HR,Haryana,Wave 2,0.012612,0.36,0.8,1515,3143390.26
+Upside,16,HR,Haryana,Wave 2,0.016,0.42,0.8,2242,3143390.26
+Upside,17,HR,Haryana,Wave 2,0.019388,0.48,0.8,3105,3143390.26
+Upside,18,HR,Haryana,Wave 2,0.022485,0.54,0.8,4051,3143390.26
+Upside,1,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,232046.31
+Upside,2,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,464092.63
+Upside,3,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,696138.94
+Upside,4,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,928185.25
+Upside,5,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,1160231.57
+Upside,6,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,1392277.88
+Upside,7,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,1624324.19
+Upside,8,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,1856370.51
+Upside,9,RJ,Rajasthan,Wave 2,0.0,0.0,0.8,0,2088416.82
+Upside,10,RJ,Rajasthan,Wave 2,0.002254,0.06,0.8,57,2320463.13
+Upside,11,RJ,Rajasthan,Wave 2,0.003339,0.12,0.8,168,2552509.45
+Upside,12,RJ,Rajasthan,Wave 2,0.00486,0.18,0.8,367,2784555.76
+Upside,13,RJ,Rajasthan,Wave 2,0.006907,0.24,0.8,695,2784555.76
+Upside,14,RJ,Rajasthan,Wave 2,0.009515,0.3,0.8,1196,2784555.76
+Upside,15,RJ,Rajasthan,Wave 2,0.012612,0.36,0.8,1903,2784555.76
+Upside,16,RJ,Rajasthan,Wave 2,0.016,0.42,0.8,2816,2784555.76
+Upside,17,RJ,Rajasthan,Wave 2,0.019388,0.48,0.8,3900,2784555.76
+Upside,18,RJ,Rajasthan,Wave 2,0.022485,0.54,0.8,5088,2784555.76
+Upside,1,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,199751.21
+Upside,2,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,399502.41
+Upside,3,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,599253.62
+Upside,4,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,799004.83
+Upside,5,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,998756.04
+Upside,6,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,1198507.24
+Upside,7,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,1398258.45
+Upside,8,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,1598009.66
+Upside,9,UP,Uttar Pradesh,Wave 2,0.0,0.0,0.8,0,1797760.87
+Upside,10,UP,Uttar Pradesh,Wave 2,0.002254,0.06,0.8,71,1997512.07
+Upside,11,UP,Uttar Pradesh,Wave 2,0.003339,0.12,0.8,209,2197263.28
+Upside,12,UP,Uttar Pradesh,Wave 2,0.00486,0.18,0.8,456,2397014.49
+Upside,13,UP,Uttar Pradesh,Wave 2,0.006907,0.24,0.8,865,2397014.49
+Upside,14,UP,Uttar Pradesh,Wave 2,0.009515,0.3,0.8,1489,2397014.49
+Upside,15,UP,Uttar Pradesh,Wave 2,0.012612,0.36,0.8,2368,2397014.49
+Upside,16,UP,Uttar Pradesh,Wave 2,0.016,0.42,0.8,3505,2397014.49
+Upside,17,UP,Uttar Pradesh,Wave 2,0.019388,0.48,0.8,4854,2397014.49
+Upside,18,UP,Uttar Pradesh,Wave 2,0.022485,0.54,0.8,6334,2397014.49
+Upside,1,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,193770.63
+Upside,2,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,387541.27
+Upside,3,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,581311.9
+Upside,4,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,775082.53
+Upside,5,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,968853.17
+Upside,6,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,1162623.8
+Upside,7,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,1356394.43
+Upside,8,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,1550165.07
+Upside,9,MP,Madhya Pradesh,Wave 2,0.0,0.0,0.8,0,1743935.7
+Upside,10,MP,Madhya Pradesh,Wave 2,0.002254,0.06,0.8,50,1937706.33
+Upside,11,MP,Madhya Pradesh,Wave 2,0.003339,0.12,0.8,148,2131476.97
+Upside,12,MP,Madhya Pradesh,Wave 2,0.00486,0.18,0.8,323,2325247.6
+Upside,13,MP,Madhya Pradesh,Wave 2,0.006907,0.24,0.8,613,2325247.6
+Upside,14,MP,Madhya Pradesh,Wave 2,0.009515,0.3,0.8,1055,2325247.6
+Upside,15,MP,Madhya Pradesh,Wave 2,0.012612,0.36,0.8,1678,2325247.6
+Upside,16,MP,Madhya Pradesh,Wave 2,0.016,0.42,0.8,2483,2325247.6
+Upside,17,MP,Madhya Pradesh,Wave 2,0.019388,0.48,0.8,3439,2325247.6
+Upside,18,MP,Madhya Pradesh,Wave 2,0.022485,0.54,0.8,4487,2325247.6
+Upside,1,OD,Odisha,Wave 2,0.0,0.0,0.8,0,133964.88
+Upside,2,OD,Odisha,Wave 2,0.0,0.0,0.8,0,267929.77
+Upside,3,OD,Odisha,Wave 2,0.0,0.0,0.8,0,401894.65
+Upside,4,OD,Odisha,Wave 2,0.0,0.0,0.8,0,535859.53
+Upside,5,OD,Odisha,Wave 2,0.0,0.0,0.8,0,669824.41
+Upside,6,OD,Odisha,Wave 2,0.0,0.0,0.8,0,803789.3
+Upside,7,OD,Odisha,Wave 2,0.0,0.0,0.8,0,937754.18
+Upside,8,OD,Odisha,Wave 2,0.0,0.0,0.8,0,1071719.06
+Upside,9,OD,Odisha,Wave 2,0.0,0.0,0.8,0,1205683.94
+Upside,10,OD,Odisha,Wave 2,0.002254,0.06,0.8,28,1339648.82
+Upside,11,OD,Odisha,Wave 2,0.003339,0.12,0.8,84,1473613.71
+Upside,12,OD,Odisha,Wave 2,0.00486,0.18,0.8,183,1607578.59
+Upside,13,OD,Odisha,Wave 2,0.006907,0.24,0.8,347,1607578.59
+Upside,14,OD,Odisha,Wave 2,0.009515,0.3,0.8,597,1607578.59
+Upside,15,OD,Odisha,Wave 2,0.012612,0.36,0.8,950,1607578.59
+Upside,16,OD,Odisha,Wave 2,0.016,0.42,0.8,1405,1607578.59
+Upside,17,OD,Odisha,Wave 2,0.019388,0.48,0.8,1946,1607578.59
+Upside,18,OD,Odisha,Wave 2,0.022485,0.54,0.8,2539,1607578.59
+Upside,1,BR,Bihar,Wave 2,0.0,0.0,0.8,0,108846.47
+Upside,2,BR,Bihar,Wave 2,0.0,0.0,0.8,0,217692.93
+Upside,3,BR,Bihar,Wave 2,0.0,0.0,0.8,0,326539.4
+Upside,4,BR,Bihar,Wave 2,0.0,0.0,0.8,0,435385.86
+Upside,5,BR,Bihar,Wave 2,0.0,0.0,0.8,0,544232.33
+Upside,6,BR,Bihar,Wave 2,0.0,0.0,0.8,0,653078.8
+Upside,7,BR,Bihar,Wave 2,0.0,0.0,0.8,0,761925.26
+Upside,8,BR,Bihar,Wave 2,0.0,0.0,0.8,0,870771.73
+Upside,9,BR,Bihar,Wave 2,0.0,0.0,0.8,0,979618.19
+Upside,10,BR,Bihar,Wave 2,0.002254,0.06,0.8,43,1088464.66
+Upside,11,BR,Bihar,Wave 2,0.003339,0.12,0.8,128,1197311.12
+Upside,12,BR,Bihar,Wave 2,0.00486,0.18,0.8,280,1306157.59
+Upside,13,BR,Bihar,Wave 2,0.006907,0.24,0.8,530,1306157.59
+Upside,14,BR,Bihar,Wave 2,0.009515,0.3,0.8,913,1306157.59
+Upside,15,BR,Bihar,Wave 2,0.012612,0.36,0.8,1452,1306157.59
+Upside,16,BR,Bihar,Wave 2,0.016,0.42,0.8,2149,1306157.59
+Upside,17,BR,Bihar,Wave 2,0.019388,0.48,0.8,2977,1306157.59
+Upside,18,BR,Bihar,Wave 2,0.022485,0.54,0.8,3884,1306157.59

@@ -1,0 +1,97 @@
+state_code,state,launch_wave,channel,budget_inr,budget_crore,expected_incremental_rx
+MH,Maharashtra,Wave 1,Field force,9223482.13,0.9223,10049
+MH,Maharashtra,Wave 1,Medical education / KOL,5270561.22,0.5271,4479
+MH,Maharashtra,Wave 1,Digital HCP engagement,4743505.1,0.4744,6202
+MH,Maharashtra,Wave 1,Institutional access,3952920.91,0.3953,3790
+MH,Maharashtra,Wave 1,Patient support,2108224.49,0.2108,1424
+MH,Maharashtra,Wave 1,Analytics and measurement,1054112.24,0.1054,229
+TN,Tamil Nadu,Wave 1,Field force,9110449.26,0.911,9847
+TN,Tamil Nadu,Wave 1,Medical education / KOL,5205971.01,0.5206,4389
+TN,Tamil Nadu,Wave 1,Digital HCP engagement,4685373.91,0.4685,6077
+TN,Tamil Nadu,Wave 1,Institutional access,3904478.25,0.3904,3713
+TN,Tamil Nadu,Wave 1,Patient support,2082388.4,0.2082,1395
+TN,Tamil Nadu,Wave 1,Analytics and measurement,1041194.2,0.1041,225
+KL,Kerala,Wave 1,Field force,8217489.59,0.8217,8317
+KL,Kerala,Wave 1,Medical education / KOL,4695708.34,0.4696,3707
+KL,Kerala,Wave 1,Digital HCP engagement,4226137.51,0.4226,5133
+KL,Kerala,Wave 1,Institutional access,3521781.25,0.3522,3136
+KL,Kerala,Wave 1,Patient support,1878283.34,0.1878,1178
+KL,Kerala,Wave 1,Analytics and measurement,939141.67,0.0939,190
+KA,Karnataka,Wave 1,Field force,7968817.28,0.7969,7913
+KA,Karnataka,Wave 1,Medical education / KOL,4553609.88,0.4554,3527
+KA,Karnataka,Wave 1,Digital HCP engagement,4098248.89,0.4098,4883
+KA,Karnataka,Wave 1,Institutional access,3415207.41,0.3415,2984
+KA,Karnataka,Wave 1,Patient support,1821443.95,0.1821,1121
+KA,Karnataka,Wave 1,Analytics and measurement,910721.98,0.0911,180
+DL,Delhi,Wave 1,Field force,7844481.13,0.7844,7714
+DL,Delhi,Wave 1,Medical education / KOL,4482560.64,0.4483,3438
+DL,Delhi,Wave 1,Digital HCP engagement,4034304.58,0.4034,4761
+DL,Delhi,Wave 1,Institutional access,3361920.48,0.3362,2909
+DL,Delhi,Wave 1,Patient support,1793024.26,0.1793,1093
+DL,Delhi,Wave 1,Analytics and measurement,896512.13,0.0897,176
+TG,Telangana,Wave 1,Field force,6895005.02,0.6895,6277
+TG,Telangana,Wave 1,Medical education / KOL,3940002.87,0.394,2797
+TG,Telangana,Wave 1,Digital HCP engagement,3546002.58,0.3546,3874
+TG,Telangana,Wave 1,Institutional access,2955002.15,0.2955,2367
+TG,Telangana,Wave 1,Patient support,1576001.15,0.1576,889
+TG,Telangana,Wave 1,Analytics and measurement,788000.57,0.0788,143
+GJ,Gujarat,Wave 1,Field force,6691545.86,0.6692,5987
+GJ,Gujarat,Wave 1,Medical education / KOL,3823740.49,0.3824,2668
+GJ,Gujarat,Wave 1,Digital HCP engagement,3441366.44,0.3441,3695
+GJ,Gujarat,Wave 1,Institutional access,2867805.37,0.2868,2258
+GJ,Gujarat,Wave 1,Patient support,1529496.2,0.1529,848
+GJ,Gujarat,Wave 1,Analytics and measurement,764748.1,0.0765,136
+WB,West Bengal,Wave 1,Field force,6646332.71,0.6646,5923
+WB,West Bengal,Wave 1,Medical education / KOL,3797904.41,0.3798,2640
+WB,West Bengal,Wave 1,Digital HCP engagement,3418113.97,0.3418,3655
+WB,West Bengal,Wave 1,Institutional access,2848428.3,0.2848,2234
+WB,West Bengal,Wave 1,Patient support,1519161.76,0.1519,839
+WB,West Bengal,Wave 1,Analytics and measurement,759580.88,0.076,135
+AP,Andhra Pradesh,Wave 2,Field force,1421702.31,0.1422,1239
+AP,Andhra Pradesh,Wave 2,Medical education / KOL,812401.32,0.0812,552
+AP,Andhra Pradesh,Wave 2,Digital HCP engagement,731161.19,0.0731,765
+AP,Andhra Pradesh,Wave 2,Institutional access,609300.99,0.0609,467
+AP,Andhra Pradesh,Wave 2,Patient support,324960.53,0.0325,175
+AP,Andhra Pradesh,Wave 2,Analytics and measurement,162480.26,0.0162,28
+PB,Punjab,Wave 2,Field force,1233314.2,0.1233,995
+PB,Punjab,Wave 2,Medical education / KOL,704750.97,0.0705,443
+PB,Punjab,Wave 2,Digital HCP engagement,634275.87,0.0634,614
+PB,Punjab,Wave 2,Institutional access,528563.23,0.0529,375
+PB,Punjab,Wave 2,Patient support,281900.39,0.0282,141
+PB,Punjab,Wave 2,Analytics and measurement,140950.19,0.0141,22
+HR,Haryana,Wave 2,Field force,1100186.59,0.11,837
+HR,Haryana,Wave 2,Medical education / KOL,628678.05,0.0629,373
+HR,Haryana,Wave 2,Digital HCP engagement,565810.25,0.0566,516
+HR,Haryana,Wave 2,Institutional access,471508.54,0.0472,315
+HR,Haryana,Wave 2,Patient support,251471.22,0.0251,118
+HR,Haryana,Wave 2,Analytics and measurement,125735.61,0.0126,19
+RJ,Rajasthan,Wave 2,Field force,974594.52,0.0975,699
+RJ,Rajasthan,Wave 2,Medical education / KOL,556911.15,0.0557,311
+RJ,Rajasthan,Wave 2,Digital HCP engagement,501220.04,0.0501,431
+RJ,Rajasthan,Wave 2,Institutional access,417683.36,0.0418,263
+RJ,Rajasthan,Wave 2,Patient support,222764.46,0.0223,99
+RJ,Rajasthan,Wave 2,Analytics and measurement,111382.23,0.0111,15
+UP,Uttar Pradesh,Wave 2,Field force,838955.07,0.0839,562
+UP,Uttar Pradesh,Wave 2,Medical education / KOL,479402.9,0.0479,250
+UP,Uttar Pradesh,Wave 2,Digital HCP engagement,431462.61,0.0431,347
+UP,Uttar Pradesh,Wave 2,Institutional access,359552.17,0.036,212
+UP,Uttar Pradesh,Wave 2,Patient support,191761.16,0.0192,79
+UP,Uttar Pradesh,Wave 2,Analytics and measurement,95880.58,0.0096,12
+MP,Madhya Pradesh,Wave 2,Field force,813836.66,0.0814,538
+MP,Madhya Pradesh,Wave 2,Medical education / KOL,465049.52,0.0465,240
+MP,Madhya Pradesh,Wave 2,Digital HCP engagement,418544.57,0.0419,332
+MP,Madhya Pradesh,Wave 2,Institutional access,348787.14,0.0349,203
+MP,Madhya Pradesh,Wave 2,Patient support,186019.81,0.0186,76
+MP,Madhya Pradesh,Wave 2,Analytics and measurement,93009.9,0.0093,12
+OD,Odisha,Wave 2,Field force,562652.5,0.0563,323
+OD,Odisha,Wave 2,Medical education / KOL,321515.72,0.0322,144
+OD,Odisha,Wave 2,Digital HCP engagement,289364.15,0.0289,199
+OD,Odisha,Wave 2,Institutional access,241136.79,0.0241,121
+OD,Odisha,Wave 2,Patient support,128606.29,0.0129,45
+OD,Odisha,Wave 2,Analytics and measurement,64303.14,0.0064,7
+BR,Bihar,Wave 2,Field force,457155.16,0.0457,246
+BR,Bihar,Wave 2,Medical education / KOL,261231.52,0.0261,109
+BR,Bihar,Wave 2,Digital HCP engagement,235108.37,0.0235,151
+BR,Bihar,Wave 2,Institutional access,195923.64,0.0196,92
+BR,Bihar,Wave 2,Patient support,104492.61,0.0104,34
+BR,Bihar,Wave 2,Analytics and measurement,52246.29,0.0052,5

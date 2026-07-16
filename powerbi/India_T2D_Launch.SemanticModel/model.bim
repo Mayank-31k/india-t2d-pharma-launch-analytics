@@ -1,0 +1,586 @@
+{
+  "name": "India_T2D_Launch",
+  "compatibilityLevel": 1601,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "expressions": [
+      {
+        "name": "RepoRoot",
+        "kind": "m",
+        "expression": "\"/workspace/scratch/e35d961c8a3f/outputs/india-t2d-pharma-launch-analytics/\"",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navigation"
+          }
+        ]
+      }
+    ],
+    "tables": [
+      {
+        "name": "State Market",
+        "columns": [
+          {
+            "name": "state_code",
+            "dataType": "string",
+            "sourceColumn": "state_code"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region"
+          },
+          {
+            "name": "adult_population_mn",
+            "dataType": "double",
+            "sourceColumn": "adult_population_mn"
+          },
+          {
+            "name": "diabetes_prevalence_pct",
+            "dataType": "double",
+            "sourceColumn": "diabetes_prevalence_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "diagnosed_rate_pct",
+            "dataType": "int64",
+            "sourceColumn": "diagnosed_rate_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "treated_rate_pct",
+            "dataType": "int64",
+            "sourceColumn": "treated_rate_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "urban_share_pct",
+            "dataType": "int64",
+            "sourceColumn": "urban_share_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "specialist_density_index",
+            "dataType": "int64",
+            "sourceColumn": "specialist_density_index"
+          },
+          {
+            "name": "gp_density_index",
+            "dataType": "int64",
+            "sourceColumn": "gp_density_index"
+          },
+          {
+            "name": "affordability_index",
+            "dataType": "int64",
+            "sourceColumn": "affordability_index"
+          },
+          {
+            "name": "private_insurance_index",
+            "dataType": "int64",
+            "sourceColumn": "private_insurance_index"
+          },
+          {
+            "name": "digital_readiness_index",
+            "dataType": "int64",
+            "sourceColumn": "digital_readiness_index"
+          },
+          {
+            "name": "access_score",
+            "dataType": "int64",
+            "sourceColumn": "access_score"
+          },
+          {
+            "name": "competitor_intensity_index",
+            "dataType": "int64",
+            "sourceColumn": "competitor_intensity_index"
+          },
+          {
+            "name": "current_class_rx_monthly",
+            "dataType": "int64",
+            "sourceColumn": "current_class_rx_monthly"
+          },
+          {
+            "name": "diabetes_population_mn",
+            "dataType": "double",
+            "sourceColumn": "diabetes_population_mn"
+          },
+          {
+            "name": "diagnosed_treated_population_mn",
+            "dataType": "double",
+            "sourceColumn": "diagnosed_treated_population_mn"
+          },
+          {
+            "name": "addressable_patients",
+            "dataType": "int64",
+            "sourceColumn": "addressable_patients"
+          },
+          {
+            "name": "burden_component",
+            "dataType": "double",
+            "sourceColumn": "burden_component"
+          },
+          {
+            "name": "prescriber_component",
+            "dataType": "double",
+            "sourceColumn": "prescriber_component"
+          },
+          {
+            "name": "access_component",
+            "dataType": "double",
+            "sourceColumn": "access_component"
+          },
+          {
+            "name": "digital_component",
+            "dataType": "double",
+            "sourceColumn": "digital_component"
+          },
+          {
+            "name": "competition_headroom_component",
+            "dataType": "double",
+            "sourceColumn": "competition_headroom_component"
+          },
+          {
+            "name": "opportunity_score",
+            "dataType": "double",
+            "sourceColumn": "opportunity_score"
+          },
+          {
+            "name": "opportunity_rank",
+            "dataType": "int64",
+            "sourceColumn": "opportunity_rank"
+          },
+          {
+            "name": "launch_wave",
+            "dataType": "string",
+            "sourceColumn": "launch_wave"
+          },
+          {
+            "name": "priority_flag",
+            "dataType": "boolean",
+            "sourceColumn": "priority_flag"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "State Market",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"data/processed/state_market.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "HCP Universe",
+        "columns": [
+          {
+            "name": "hcp_id",
+            "dataType": "string",
+            "sourceColumn": "hcp_id"
+          },
+          {
+            "name": "state_code",
+            "dataType": "string",
+            "sourceColumn": "state_code"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "sourceColumn": "city"
+          },
+          {
+            "name": "specialty",
+            "dataType": "string",
+            "sourceColumn": "specialty"
+          },
+          {
+            "name": "practice_setting",
+            "dataType": "string",
+            "sourceColumn": "practice_setting"
+          },
+          {
+            "name": "years_in_practice",
+            "dataType": "int64",
+            "sourceColumn": "years_in_practice"
+          },
+          {
+            "name": "monthly_t2d_patients",
+            "dataType": "int64",
+            "sourceColumn": "monthly_t2d_patients"
+          },
+          {
+            "name": "current_class_rx_monthly",
+            "dataType": "int64",
+            "sourceColumn": "current_class_rx_monthly"
+          },
+          {
+            "name": "access_probability",
+            "dataType": "double",
+            "sourceColumn": "access_probability",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "digital_engagement_score",
+            "dataType": "double",
+            "sourceColumn": "digital_engagement_score"
+          },
+          {
+            "name": "peer_influence_score",
+            "dataType": "double",
+            "sourceColumn": "peer_influence_score"
+          },
+          {
+            "name": "adoption_propensity",
+            "dataType": "double",
+            "sourceColumn": "adoption_propensity",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "priority_score",
+            "dataType": "double",
+            "sourceColumn": "priority_score"
+          },
+          {
+            "name": "hcp_tier",
+            "dataType": "string",
+            "sourceColumn": "hcp_tier"
+          },
+          {
+            "name": "recommended_channel",
+            "dataType": "string",
+            "sourceColumn": "recommended_channel"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "HCP Universe",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"data/processed/hcp_universe.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Forecast",
+        "columns": [
+          {
+            "name": "scenario",
+            "dataType": "string",
+            "sourceColumn": "scenario"
+          },
+          {
+            "name": "launch_month",
+            "dataType": "int64",
+            "sourceColumn": "launch_month"
+          },
+          {
+            "name": "state_code",
+            "dataType": "string",
+            "sourceColumn": "state_code"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state"
+          },
+          {
+            "name": "launch_wave",
+            "dataType": "string",
+            "sourceColumn": "launch_wave"
+          },
+          {
+            "name": "adoption_rate",
+            "dataType": "double",
+            "sourceColumn": "adoption_rate"
+          },
+          {
+            "name": "access_rate",
+            "dataType": "double",
+            "sourceColumn": "access_rate"
+          },
+          {
+            "name": "persistence_rate",
+            "dataType": "double",
+            "sourceColumn": "persistence_rate"
+          },
+          {
+            "name": "monthly_prescriptions",
+            "dataType": "int64",
+            "sourceColumn": "monthly_prescriptions"
+          },
+          {
+            "name": "cumulative_budget_inr",
+            "dataType": "double",
+            "sourceColumn": "cumulative_budget_inr",
+            "formatString": "\u20b9#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Forecast",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"data/processed/forecast_state_monthly.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Budget",
+        "columns": [
+          {
+            "name": "state_code",
+            "dataType": "string",
+            "sourceColumn": "state_code"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state"
+          },
+          {
+            "name": "launch_wave",
+            "dataType": "string",
+            "sourceColumn": "launch_wave"
+          },
+          {
+            "name": "channel",
+            "dataType": "string",
+            "sourceColumn": "channel"
+          },
+          {
+            "name": "budget_inr",
+            "dataType": "double",
+            "sourceColumn": "budget_inr",
+            "formatString": "\u20b9#,0"
+          },
+          {
+            "name": "budget_crore",
+            "dataType": "double",
+            "sourceColumn": "budget_crore",
+            "formatString": "\u20b9#,0"
+          },
+          {
+            "name": "expected_incremental_rx",
+            "dataType": "int64",
+            "sourceColumn": "expected_incremental_rx"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Budget",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"data/processed/budget_allocation.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pilot Scorecard",
+        "columns": [
+          {
+            "name": "kpi",
+            "dataType": "string",
+            "sourceColumn": "kpi"
+          },
+          {
+            "name": "definition",
+            "dataType": "string",
+            "sourceColumn": "definition"
+          },
+          {
+            "name": "month_6_gate",
+            "dataType": "int64",
+            "sourceColumn": "month_6_gate"
+          },
+          {
+            "name": "unit",
+            "dataType": "string",
+            "sourceColumn": "unit"
+          },
+          {
+            "name": "direction",
+            "dataType": "string",
+            "sourceColumn": "direction"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pilot Scorecard",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"data/processed/pilot_scorecard.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Scenario Assumptions",
+        "columns": [
+          {
+            "name": "scenario",
+            "dataType": "string",
+            "sourceColumn": "scenario"
+          },
+          {
+            "name": "peak_adoption_pct",
+            "dataType": "double",
+            "sourceColumn": "peak_adoption_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "month_12_access_pct",
+            "dataType": "int64",
+            "sourceColumn": "month_12_access_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "persistence_pct",
+            "dataType": "int64",
+            "sourceColumn": "persistence_pct",
+            "formatString": "0.0"
+          },
+          {
+            "name": "ramp_speed",
+            "dataType": "double",
+            "sourceColumn": "ramp_speed"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Scenario Assumptions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"data/processed/scenario_assumptions.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Model Evaluation",
+        "columns": [
+          {
+            "name": "model",
+            "dataType": "string",
+            "sourceColumn": "model"
+          },
+          {
+            "name": "fold",
+            "dataType": "string",
+            "sourceColumn": "fold"
+          },
+          {
+            "name": "observations",
+            "dataType": "int64",
+            "sourceColumn": "observations"
+          },
+          {
+            "name": "mae",
+            "dataType": "double",
+            "sourceColumn": "mae"
+          },
+          {
+            "name": "rmse",
+            "dataType": "double",
+            "sourceColumn": "rmse"
+          },
+          {
+            "name": "mape",
+            "dataType": "double",
+            "sourceColumn": "mape",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "wmape",
+            "dataType": "double",
+            "sourceColumn": "wmape",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "r2",
+            "dataType": "double",
+            "sourceColumn": "r2"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Model Evaluation",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(RepoRoot & \"models/model_evaluation.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true])",
+                "in",
+                "    PromotedHeaders"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"State Market\", \"HCP Universe\", \"Forecast\", \"Budget\", \"Pilot Scorecard\", \"Scenario Assumptions\", \"Model Evaluation\"]"
+      }
+    ]
+  }
+}

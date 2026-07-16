@@ -1,0 +1,87 @@
+table,table_definition,column,data_type,definition,unit_or_domain,source_class,pii_flag
+state_market,"Synthetic state-level market, access and prioritization table.",state_code,object,State code,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",state,object,State,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",region,object,Region,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",adult_population_mn,float64,"Synthetic adult population proxy, millions.",See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",diabetes_prevalence_pct,float64,Synthetic state prevalence proxy calibrated to published interstate variation; not an official estimate.,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",diagnosed_rate_pct,int64,Diagnosed rate pct,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",treated_rate_pct,int64,Treated rate pct,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",urban_share_pct,int64,Urban share pct,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",specialist_density_index,int64,Specialist density index,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",gp_density_index,int64,Gp density index,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",affordability_index,int64,Affordability index,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",private_insurance_index,int64,Private insurance index,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",digital_readiness_index,int64,Digital readiness index,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",access_score,int64,Access score,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",competitor_intensity_index,int64,Competitor intensity index,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",current_class_rx_monthly,int64,Current class rx monthly,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",diabetes_population_mn,float64,Diabetes population mn,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",diagnosed_treated_population_mn,float64,Diagnosed treated population mn,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",addressable_patients,int64,Diagnosed-treated population multiplied by hypothetical 42% clinical eligibility.,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",burden_component,float64,Burden component,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",prescriber_component,float64,Prescriber component,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",access_component,float64,Access component,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",digital_component,float64,Digital component,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",competition_headroom_component,float64,Competition headroom component,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",opportunity_score,float64,"Weighted 0-100 score: burden 35%, prescriber 25%, access 20%, digital 10%, competition headroom 10%.",See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",opportunity_rank,int64,Opportunity rank,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",launch_wave,object,Launch wave,See README / values,Synthetic / modelled,No
+state_market,"Synthetic state-level market, access and prioritization table.",priority_flag,bool,Priority flag,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,hcp_id,object,Hcp id,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,state_code,object,State code,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,state,object,State,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,city,object,City,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,specialty,object,Specialty,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,practice_setting,object,Practice setting,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,years_in_practice,int64,Years in practice,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,monthly_t2d_patients,int64,Monthly t2d patients,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,current_class_rx_monthly,int64,Current class rx monthly,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,access_probability,float64,Access probability,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,digital_engagement_score,float64,Digital engagement score,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,peer_influence_score,float64,Peer influence score,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,adoption_propensity,float64,Adoption propensity,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,priority_score,float64,"Weighted 0-100 HCP score using volume, current class Rx, access, digital, influence and adoption propensity.",See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,hcp_tier,object,Hcp tier,See README / values,Synthetic / modelled,No
+hcp_universe,Synthetic anonymized HCP universe for segmentation and targeting.,recommended_channel,object,Recommended channel,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,month,object,Month,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,state_code,object,State code,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,state,object,State,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,month_index,int64,Month index,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,field_calls,int64,Field calls,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,digital_touches,int64,Digital touches,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,access_pct,float64,Access pct,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,active_hcps,int64,Active hcps,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,competitor_share,float64,Competitor share,See README / values,Synthetic / modelled,No
+analog_monthly_rx,Synthetic analog-launch monthly panel for time-based model evaluation.,analog_prescriptions,int64,Synthetic prescriptions for a comparable launch; model-training target only.,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,state_code,object,State code,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,state,object,State,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,launch_wave,object,Launch wave,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,channel,object,Channel,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,budget_inr,float64,Budget inr,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,budget_crore,float64,Budget crore,See README / values,Synthetic / modelled,No
+budget_allocation,INR 20 crore allocation by state and channel.,expected_incremental_rx,int64,"Illustrative response estimate, not causal lift.",See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,scenario,object,Scenario,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,launch_month,int64,Launch month,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,state_code,object,State code,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,state,object,State,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,launch_wave,object,Launch wave,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,adoption_rate,float64,Adoption rate,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,access_rate,float64,Access rate,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,persistence_rate,float64,Persistence rate,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,monthly_prescriptions,int64,Scenario-based 30-day prescription equivalents.,See README / values,Synthetic / modelled,No
+forecast_state_monthly,Scenario forecast by state and launch month.,cumulative_budget_inr,float64,Planned cumulative spend through the launch month.,See README / values,Synthetic / modelled,No
+forecast_summary,National scenario roll-up by launch month.,scenario,object,Scenario,See README / values,Synthetic / modelled,No
+forecast_summary,National scenario roll-up by launch month.,launch_month,int64,Launch month,See README / values,Synthetic / modelled,No
+forecast_summary,National scenario roll-up by launch month.,monthly_prescriptions,int64,Scenario-based 30-day prescription equivalents.,See README / values,Synthetic / modelled,No
+forecast_summary,National scenario roll-up by launch month.,active_states,int64,Active states,See README / values,Synthetic / modelled,No
+forecast_summary,National scenario roll-up by launch month.,cumulative_prescriptions,int64,Cumulative prescriptions,See README / values,Synthetic / modelled,No
+scenario_assumptions,Editable forecast assumptions.,scenario,object,Scenario,See README / values,Synthetic / modelled,No
+scenario_assumptions,Editable forecast assumptions.,peak_adoption_pct,float64,Peak adoption pct,See README / values,Synthetic / modelled,No
+scenario_assumptions,Editable forecast assumptions.,month_12_access_pct,int64,Month 12 access pct,See README / values,Synthetic / modelled,No
+scenario_assumptions,Editable forecast assumptions.,persistence_pct,int64,Persistence pct,See README / values,Synthetic / modelled,No
+scenario_assumptions,Editable forecast assumptions.,ramp_speed,float64,Ramp speed,See README / values,Synthetic / modelled,No
+pilot_scorecard,Pilot KPI definitions and scale-up gates.,kpi,object,Kpi,See README / values,Synthetic / modelled,No
+pilot_scorecard,Pilot KPI definitions and scale-up gates.,definition,object,Definition,See README / values,Synthetic / modelled,No
+pilot_scorecard,Pilot KPI definitions and scale-up gates.,month_6_gate,int64,Month 6 gate,See README / values,Synthetic / modelled,No
+pilot_scorecard,Pilot KPI definitions and scale-up gates.,unit,object,Unit,See README / values,Synthetic / modelled,No
+pilot_scorecard,Pilot KPI definitions and scale-up gates.,direction,object,Direction,See README / values,Synthetic / modelled,No

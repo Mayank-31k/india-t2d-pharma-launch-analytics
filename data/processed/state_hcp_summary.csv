@@ -1,0 +1,49 @@
+state_code,state,hcp_tier,hcp_count,current_class_rx
+AP,Andhra Pradesh,Tier A,10,412
+AP,Andhra Pradesh,Tier B,24,630
+AP,Andhra Pradesh,Tier C,29,504
+BR,Bihar,Tier A,2,139
+BR,Bihar,Tier B,4,175
+BR,Bihar,Tier C,81,1817
+DL,Delhi,Tier A,19,760
+DL,Delhi,Tier B,23,436
+DL,Delhi,Tier C,10,148
+GJ,Gujarat,Tier A,16,787
+GJ,Gujarat,Tier B,18,414
+GJ,Gujarat,Tier C,34,602
+HR,Haryana,Tier A,10,561
+HR,Haryana,Tier B,18,422
+HR,Haryana,Tier C,23,355
+KA,Karnataka,Tier A,16,835
+KA,Karnataka,Tier B,31,693
+KA,Karnataka,Tier C,25,428
+KL,Kerala,Tier A,11,523
+KL,Kerala,Tier B,34,829
+KL,Kerala,Tier C,13,205
+MH,Maharashtra,Tier A,26,1104
+MH,Maharashtra,Tier B,44,1007
+MH,Maharashtra,Tier C,27,429
+MP,Madhya Pradesh,Tier A,1,89
+MP,Madhya Pradesh,Tier B,17,490
+MP,Madhya Pradesh,Tier C,55,1204
+OD,Odisha,Tier A,6,347
+OD,Odisha,Tier B,10,299
+OD,Odisha,Tier C,41,739
+PB,Punjab,Tier A,10,450
+PB,Punjab,Tier B,19,500
+PB,Punjab,Tier C,23,348
+RJ,Rajasthan,Tier A,6,358
+RJ,Rajasthan,Tier B,20,615
+RJ,Rajasthan,Tier C,47,877
+TG,Telangana,Tier A,15,546
+TG,Telangana,Tier B,28,635
+TG,Telangana,Tier C,15,199
+TN,Tamil Nadu,Tier A,15,752
+TN,Tamil Nadu,Tier B,41,798
+TN,Tamil Nadu,Tier C,21,291
+UP,Uttar Pradesh,Tier A,3,147
+UP,Uttar Pradesh,Tier B,29,1068
+UP,Uttar Pradesh,Tier C,83,1672
+WB,West Bengal,Tier A,6,237
+WB,West Bengal,Tier B,37,1004
+WB,West Bengal,Tier C,41,680

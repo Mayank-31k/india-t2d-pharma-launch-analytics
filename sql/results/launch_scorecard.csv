@@ -1,0 +1,7 @@
+kpi,definition,month_6_gate,unit,direction
+Tier A reach,% of Tier A HCPs with 2+ meaningful engagements,70,%,Higher is better
+New writer conversion,% of reached target HCPs writing at least once,18,%,Higher is better
+Repeat writer rate,% of new writers prescribing again within 60 days,42,%,Higher is better
+Institutional access,% of priority institutions with formulary / procurement access,55,%,Higher is better
+Cost per incremental Rx,Launch investment divided by modelled incremental prescriptions,950,INR,Lower is better
+90-day persistence,% of initiated patients with an Rx at day 90 proxy,68,%,Higher is better

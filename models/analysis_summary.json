@@ -1,0 +1,25 @@
+{
+  "first_wave_states": [
+    "Maharashtra",
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka",
+    "Delhi",
+    "Telangana",
+    "Gujarat",
+    "West Bengal"
+  ],
+  "first_wave_addressable_patients": 8487784,
+  "tier_a_hcps": 172,
+  "tier_b_hcps": 397,
+  "base_year_1_prescriptions": 310697,
+  "scenario_year_1_prescriptions": {
+    "Base": 310697,
+    "Conservative": 118931,
+    "Upside": 671889
+  },
+  "marketing_budget_inr": 200000000.0,
+  "best_analog_model": "Naive prior month",
+  "best_analog_wmape": 0.04261294192963759,
+  "database": "data/processed/launch_analytics.db"
+}
