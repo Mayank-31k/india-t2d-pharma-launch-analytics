@@ -4,6 +4,18 @@ An end-to-end decision analytics portfolio project for a hypothetical Type 2 dia
 
 > Portfolio safety: all state, HCP, prescription, response and budget rows are synthetic. Public sources calibrate the national context and risk framework; no patient-level or proprietary commercial data is used.
 
+![Executive launch overview](powerbi/screenshots/01_executive_overview.png)
+
+## Portfolio at a glance
+
+| Decision | Recommendation |
+|---|---|
+| Where to launch | Eight-state first wave led by Maharashtra and Tamil Nadu |
+| Whom to activate | 172 Tier A and 397 Tier B synthetic HCPs |
+| What to plan for | 310,697 Year-1 base prescriptions within a 118,931–671,889 range |
+| How to invest | INR 20 crore across field, medical, digital, access, support and measurement |
+| When to scale | Only after access, conversion, repeat-writing, persistence and efficiency gates |
+
 ## Client problem
 
 A pharmaceutical company plans to launch a new Type 2 diabetes product in India. It needs to:
@@ -110,6 +122,12 @@ sqlite3 data/processed/launch_analytics.db < sql/02_state_prioritization.sql
 `powerbi/India_T2D_Launch.pbip` is a source-control-friendly Power BI Project starter connected to the semantic-model folder. The folder also contains the import-ready CSVs, Power Query M, DAX measures, a Monid-inspired theme and three high-resolution dashboard screenshots.
 
 Microsoft documents that PBIP/PBIX conversion can only be completed inside Power BI Desktop. Open the PBIP, follow `powerbi/BUILD_GUIDE.md`, refresh the data, and use **File > Save As > Power BI file (.pbix)**. A fake `.pbix` is intentionally not included.
+
+### Dashboard gallery
+
+| Geography and HCP prioritisation | Forecast, investment and launch controls |
+|---|---|
+| ![Geography and HCP prioritisation](powerbi/screenshots/02_geography_hcp.png) | ![Forecast, investment and launch controls](powerbi/screenshots/03_forecast_budget_risk.png) |
 
 ## Important insights
 
