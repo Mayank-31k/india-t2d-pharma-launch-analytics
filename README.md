@@ -142,7 +142,7 @@ Microsoft documents that PBIP/PBIX conversion can only be completed inside Power
 - State prevalence, HCP and prescription rows are synthetic proxies, not official market estimates.
 - The analog backtest evaluates forecasting discipline, not the efficacy or commercial performance of a real molecule.
 - Budget response is a scenario assumption; no causal incrementality experiment is available.
-- Real deployment requires commercial claims or audit data, CRM activity, formulary/access status, net price, supply capacity and compliance review.
+- Real deployment requires commercial claims or audit data, CRM activity, formulary/access status, net price, supply capacity and compliance review
 - The work is commercial analytics only and is not medical advice or a clinical recommendation.
 
 ## Sources
