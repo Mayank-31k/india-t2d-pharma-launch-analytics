@@ -151,7 +151,6 @@ Microsoft documents that PBIP/PBIX conversion can only be completed inside Power
 - [ICMR-INDIAB-17 study](https://pubmed.ncbi.nlm.nih.gov/37301218/)
 - [CDSCO New Drugs and Clinical Trials Rules](https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/New-Drugs/)
 - [NPPA DPCO overview](https://www.nppaindia.nic.in/proactivedisclosure)
-- [ZS - About](https://www.zs.com/about/offices)
 - [Microsoft Power BI Projects](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview)
 
 Detailed provenance is in `data/reference/source_register.csv`.
