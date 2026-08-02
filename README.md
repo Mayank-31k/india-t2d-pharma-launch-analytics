@@ -35,18 +35,6 @@ A pharmaceutical company plans to launch a new Type 2 diabetes product in India.
 - **Budget:** 35% field force, 20% medical education/KOL, 18% digital HCP engagement, 15% institutional access, 8% patient support and 4% measurement.
 - **Decision rule:** scale Wave 2 only after the pilot reaches the access, conversion, repeat-writing, persistence and cost-per-incremental-Rx gates in `data/processed/pilot_scorecard.csv`.
 
-## Why this is relevant to a ZS Decision Analytics Associate role
-
-The uploaded campus JD emphasizes robust analytical models, actionable healthcare insight, client decisions, custom solutioning, communication and comfort with ambiguity. This project demonstrates each capability through a reproducible model, SQL decision layer, executive Power BI design and a client-ready presentation.
-
-| Role capability | Evidence in this repository |
-|---|---|
-| Robust analytical modelling | Rolling-origin backtest of four forecasting approaches; scenario model; transparent state/HCP scoring |
-| Tell stories with data | Executive dashboard screenshots and 11-slide recommendation deck |
-| Drive client decisions | Wave selection, budget allocation and explicit launch gates |
-| Custom solutioning | India-specific access, NPPA pricing and CDSCO regulatory considerations |
-| Tech savvy | Python, SQL, SQLite, Power BI project source, DAX and reproducible tests |
-| Critical thinking | Simple naive model wins the analog backtest; complexity is not chosen without evidence |
 
 ## Analytical workflow
 
